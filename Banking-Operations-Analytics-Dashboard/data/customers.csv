@@ -1,0 +1,501 @@
+Customer_ID,Customer_Name,Customer_Category,Gender,Age_Group,City,Occupation,Customer_Since,Preferred_Channel,Customer_Status
+CUST0001,Kavya Sharma,Student,Other,18-25,Thiruvananthapuram,Homemaker,2020-09-30,UPI,Active
+CUST0002,Kavya Bhat,Senior Citizen,Other,51-65,Kochi,Retired,2020-06-14,Branch,Active
+CUST0003,Priya Patel,Senior Citizen,Other,66+,Coimbatore,Student,2018-01-27,ATM,Active
+CUST0004,Ananya Bose,Self-Employed,Male,18-25,Mumbai,Student,2022-04-06,Mobile Banking,Active
+CUST0005,Aditya Kulkarni,Salary,Male,66+,Mumbai,Government Employee,2022-03-31,ATM,Active
+CUST0006,Aditya Thomas,Retail,Female,36-50,Coimbatore,Student,2021-03-31,UPI,Active
+CUST0007,Kiran Iyer,Retail,Other,26-35,Kozhikode,Retired,2020-12-29,UPI,Active
+CUST0008,Kavya Verma,Salary,Female,66+,Thrissur,Government Employee,2024-03-31,Branch,Active
+CUST0009,Kiran Verma,Retail,Female,26-35,Mangaluru,Self-Employed,2024-05-12,Mobile Banking,Active
+CUST0010,Tanvi Joseph,Retail,Other,18-25,Mumbai,Self-Employed,2024-04-18,Mobile Banking,Active
+CUST0011,Sana Iyer,Retail,Female,66+,Thiruvananthapuram,Small Business Owner,2023-09-19,UPI,Active
+CUST0012,Vikram Rao,Salary,Other,18-25,Bengaluru,Retired,2022-04-13,Mobile Banking,Active
+CUST0013,Priya Joseph,Self-Employed,Other,36-50,Chennai,Salaried Professional,2024-01-09,ATM,Active
+CUST0014,Shreya Patel,Retail,Other,36-50,Thiruvananthapuram,Government Employee,2020-12-14,UPI,Active
+CUST0015,Priya Patel,Salary,Other,26-35,Hyderabad,Salaried Professional,2022-03-12,UPI,Active
+CUST0016,Kavya Nair,Retail,Female,26-35,Mumbai,Salaried Professional,2021-06-13,Branch,Active
+CUST0017,Arjun Naidu,Retail,Other,36-50,Kozhikode,Student,2019-05-31,UPI,Active
+CUST0018,Kiran Pillai,Small Business,Male,51-65,Chennai,Self-Employed,2020-04-03,Mobile Banking,Active
+CUST0019,Varun Kulkarni,Retail,Female,18-25,Mumbai,Small Business Owner,2018-03-28,Branch,Active
+CUST0020,Nikhil Iyer,Retail,Other,18-25,Thrissur,Student,2018-05-09,UPI,Active
+CUST0021,Varun Naidu,Retail,Female,51-65,Mangaluru,Government Employee,2024-05-27,UPI,Active
+CUST0022,Sanjay Nair,Student,Other,18-25,Thiruvananthapuram,Salaried Professional,2023-03-28,UPI,Active
+CUST0023,Tanvi Rao,Self-Employed,Female,26-35,Coimbatore,Small Business Owner,2020-02-19,ATM,Active
+CUST0024,Ananya Nair,Small Business,Other,26-35,Hyderabad,Government Employee,2024-03-04,Branch,Active
+CUST0025,Sana Naidu,Self-Employed,Female,26-35,Coimbatore,Salaried Professional,2022-07-23,Branch,Active
+CUST0026,Neha Gupta,Salary,Other,51-65,Hyderabad,Homemaker,2023-02-07,UPI,Active
+CUST0027,Sanjay Kulkarni,Retail,Female,66+,Chennai,Salaried Professional,2024-06-30,Branch,Active
+CUST0028,Shreya Iyer,Small Business,Female,36-50,Thiruvananthapuram,Retired,2018-08-21,Branch,Active
+CUST0029,Kavya Shetty,Salary,Other,66+,Kochi,Retired,2024-05-22,Branch,Active
+CUST0030,Meera Verma,Senior Citizen,Female,66+,Bengaluru,Self-Employed,2020-04-16,Branch,Active
+CUST0031,Aarav Rao,Salary,Other,51-65,Mumbai,Salaried Professional,2018-10-25,Branch,Active
+CUST0032,Kavya Bose,Retail,Male,51-65,Kozhikode,Self-Employed,2018-10-09,Mobile Banking,Active
+CUST0033,Neha Reddy,Senior Citizen,Female,51-65,Bengaluru,Salaried Professional,2024-03-21,Mobile Banking,Active
+CUST0034,Kiran Verma,Retail,Female,26-35,Bengaluru,Retired,2020-05-12,UPI,Active
+CUST0035,Maya Nair,Self-Employed,Female,18-25,Chennai,Government Employee,2022-10-01,Branch,Inactive
+CUST0036,Tanvi Menon,Retail,Female,26-35,Thiruvananthapuram,Homemaker,2022-10-18,Mobile Banking,Active
+CUST0037,Riya Sharma,Self-Employed,Female,36-50,Bengaluru,Student,2019-08-30,Mobile Banking,Active
+CUST0038,Meera Thomas,Self-Employed,Other,51-65,Thiruvananthapuram,Student,2020-05-10,Mobile Banking,Active
+CUST0039,Kavya Patel,Salary,Female,36-50,Coimbatore,Salaried Professional,2019-09-26,Branch,Active
+CUST0040,Maya Patel,Self-Employed,Other,26-35,Thiruvananthapuram,Self-Employed,2020-10-13,Mobile Banking,Active
+CUST0041,Pooja Pillai,Retail,Female,51-65,Thrissur,Salaried Professional,2023-03-01,UPI,Active
+CUST0042,Pooja Bhat,Retail,Male,18-25,Hyderabad,Student,2021-02-17,Internet Banking,Active
+CUST0043,Aditi Reddy,Small Business,Other,26-35,Coimbatore,Student,2020-12-23,UPI,Active
+CUST0044,Ishaan Joseph,Senior Citizen,Female,66+,Coimbatore,Salaried Professional,2024-06-19,UPI,Active
+CUST0045,Pooja Gupta,Student,Female,26-35,Chennai,Retired,2020-03-18,ATM,Active
+CUST0046,Nikhil Das,Student,Other,18-25,Bengaluru,Retired,2022-07-31,Branch,Active
+CUST0047,Vikram Shetty,Small Business,Male,36-50,Coimbatore,Retired,2019-12-14,Mobile Banking,Active
+CUST0048,Zoya Verma,Retail,Male,51-65,Mangaluru,Self-Employed,2024-10-20,UPI,Active
+CUST0049,Meera Iyer,Self-Employed,Male,66+,Hyderabad,Homemaker,2019-11-27,UPI,Active
+CUST0050,Kavya Kumar,Self-Employed,Female,36-50,Kochi,Salaried Professional,2021-06-25,ATM,Active
+CUST0051,Zoya Shetty,Self-Employed,Female,18-25,Coimbatore,Self-Employed,2022-08-25,ATM,Active
+CUST0052,Kavya Patel,Student,Other,18-25,Hyderabad,Self-Employed,2022-10-08,Branch,Active
+CUST0053,Meera Bhat,Self-Employed,Other,26-35,Mumbai,Student,2023-03-19,Internet Banking,Active
+CUST0054,Rohan Patel,Senior Citizen,Other,66+,Mangaluru,Self-Employed,2024-02-23,ATM,Active
+CUST0055,Zoya Thomas,Student,Male,26-35,Mangaluru,Salaried Professional,2023-06-08,UPI,Active
+CUST0056,Arjun Sharma,Retail,Female,51-65,Coimbatore,Homemaker,2018-11-27,Branch,Active
+CUST0057,Riya Nair,Salary,Female,26-35,Coimbatore,Self-Employed,2023-03-24,Mobile Banking,Active
+CUST0058,Sana Menon,Student,Male,26-35,Bengaluru,Government Employee,2022-04-08,ATM,Active
+CUST0059,Vikram Thomas,Self-Employed,Male,36-50,Thrissur,Student,2024-02-15,UPI,Active
+CUST0060,Sanjay Patel,Retail,Male,36-50,Kozhikode,Retired,2022-07-15,UPI,Active
+CUST0061,Arjun Rao,Senior Citizen,Female,51-65,Kochi,Student,2022-10-22,ATM,Active
+CUST0062,Maya Gupta,Retail,Male,36-50,Thiruvananthapuram,Self-Employed,2022-04-02,Branch,Active
+CUST0063,Priya Nair,Small Business,Female,26-35,Thrissur,Small Business Owner,2018-10-09,Mobile Banking,Active
+CUST0064,Varun Kumar,Retail,Male,36-50,Bengaluru,Government Employee,2019-04-14,ATM,Active
+CUST0065,Neha Reddy,Small Business,Other,36-50,Kochi,Student,2019-11-02,UPI,Active
+CUST0066,Aditya Shetty,Salary,Other,66+,Thrissur,Salaried Professional,2020-03-23,UPI,Active
+CUST0067,Pooja Kulkarni,Student,Male,26-35,Chennai,Salaried Professional,2018-06-18,UPI,Active
+CUST0068,Riya Bose,Self-Employed,Other,51-65,Mangaluru,Homemaker,2019-03-09,Branch,Active
+CUST0069,Tanvi Naidu,Salary,Male,36-50,Coimbatore,Government Employee,2024-11-27,UPI,Active
+CUST0070,Maya Rao,Self-Employed,Female,51-65,Mangaluru,Retired,2018-12-21,UPI,Active
+CUST0071,Sana Kumar,Retail,Male,51-65,Bengaluru,Student,2020-01-15,ATM,Active
+CUST0072,Ishaan Iyer,Small Business,Female,36-50,Coimbatore,Self-Employed,2023-10-18,UPI,Active
+CUST0073,Aarav Iyer,Salary,Male,36-50,Thrissur,Self-Employed,2023-01-10,UPI,Active
+CUST0074,Sanjay Kulkarni,Senior Citizen,Male,66+,Chennai,Homemaker,2022-10-09,UPI,Active
+CUST0075,Ananya Kulkarni,Retail,Other,36-50,Kozhikode,Small Business Owner,2021-07-16,ATM,Active
+CUST0076,Vikram Pillai,Self-Employed,Female,66+,Thrissur,Student,2023-11-19,ATM,Active
+CUST0077,Aditi Nair,Retail,Other,36-50,Bengaluru,Homemaker,2021-01-28,Internet Banking,Active
+CUST0078,Varun Pillai,Self-Employed,Male,18-25,Mangaluru,Self-Employed,2018-02-20,ATM,Inactive
+CUST0079,Aditya Das,Retail,Male,51-65,Thiruvananthapuram,Retired,2019-04-13,UPI,Active
+CUST0080,Aditya Thomas,Retail,Female,36-50,Hyderabad,Government Employee,2021-05-29,UPI,Active
+CUST0081,Rohan Pillai,Senior Citizen,Other,66+,Coimbatore,Student,2023-01-20,UPI,Active
+CUST0082,Zoya Kumar,Small Business,Male,18-25,Thiruvananthapuram,Small Business Owner,2020-05-01,ATM,Active
+CUST0083,Sana Pillai,Retail,Female,26-35,Thrissur,Student,2024-08-29,UPI,Active
+CUST0084,Zoya Shetty,Salary,Other,36-50,Thrissur,Self-Employed,2020-12-19,Branch,Active
+CUST0085,Aditya Nair,Retail,Female,26-35,Bengaluru,Retired,2019-08-06,UPI,Active
+CUST0086,Kiran Das,Retail,Male,18-25,Hyderabad,Retired,2021-05-30,UPI,Active
+CUST0087,Vikram Joseph,Retail,Female,26-35,Thiruvananthapuram,Small Business Owner,2021-08-13,Internet Banking,Active
+CUST0088,Aditi Patel,Senior Citizen,Male,66+,Hyderabad,Homemaker,2024-06-18,UPI,Active
+CUST0089,Aditya Naidu,Small Business,Male,26-35,Coimbatore,Student,2023-07-08,ATM,Active
+CUST0090,Neha Das,Retail,Other,26-35,Kochi,Self-Employed,2023-07-23,Branch,Active
+CUST0091,Aarav Kulkarni,Retail,Male,36-50,Coimbatore,Salaried Professional,2023-10-09,Branch,Active
+CUST0092,Ishaan Joseph,Self-Employed,Other,36-50,Kozhikode,Student,2018-07-31,UPI,Active
+CUST0093,Kavya Patel,Retail,Male,66+,Hyderabad,Salaried Professional,2024-10-29,UPI,Active
+CUST0094,Ananya Sharma,Small Business,Male,51-65,Bengaluru,Retired,2023-03-06,UPI,Active
+CUST0095,Tanvi Sharma,Salary,Male,36-50,Thrissur,Retired,2023-02-14,UPI,Active
+CUST0096,Nikhil Bhat,Self-Employed,Male,26-35,Kochi,Student,2022-08-27,UPI,Active
+CUST0097,Tanvi Naidu,Senior Citizen,Male,51-65,Chennai,Retired,2023-01-04,Mobile Banking,Active
+CUST0098,Varun Das,Small Business,Female,51-65,Coimbatore,Salaried Professional,2020-09-05,ATM,Active
+CUST0099,Sana Nair,Small Business,Female,26-35,Hyderabad,Retired,2019-09-16,ATM,Active
+CUST0100,Aarav Sharma,Self-Employed,Male,18-25,Kozhikode,Salaried Professional,2023-02-15,UPI,Inactive
+CUST0101,Nikhil Kulkarni,Retail,Male,36-50,Chennai,Homemaker,2018-11-25,UPI,Active
+CUST0102,Kavya Pillai,Self-Employed,Female,18-25,Thiruvananthapuram,Self-Employed,2018-10-08,Internet Banking,Active
+CUST0103,Aarav Nair,Student,Male,18-25,Kochi,Student,2021-05-11,ATM,Active
+CUST0104,Diya Patel,Retail,Female,26-35,Mumbai,Government Employee,2020-01-08,ATM,Active
+CUST0105,Rohan Joseph,Salary,Male,36-50,Bengaluru,Homemaker,2020-08-09,Branch,Active
+CUST0106,Aditya Rao,Small Business,Male,36-50,Mumbai,Student,2019-10-10,UPI,Active
+CUST0107,Rahul Naidu,Retail,Female,51-65,Thrissur,Self-Employed,2020-03-26,UPI,Active
+CUST0108,Maya Menon,Small Business,Other,26-35,Kochi,Retired,2022-06-10,UPI,Active
+CUST0109,Vikram Bose,Small Business,Female,36-50,Thrissur,Retired,2020-07-31,ATM,Active
+CUST0110,Zoya Reddy,Self-Employed,Other,36-50,Kochi,Student,2019-07-15,Mobile Banking,Active
+CUST0111,Nikhil Gupta,Salary,Female,18-25,Thrissur,Small Business Owner,2021-04-23,Mobile Banking,Active
+CUST0112,Diya Joseph,Salary,Male,36-50,Bengaluru,Homemaker,2021-01-21,Mobile Banking,Active
+CUST0113,Meera Das,Salary,Other,18-25,Chennai,Salaried Professional,2020-07-13,Mobile Banking,Active
+CUST0114,Varun Das,Salary,Other,26-35,Chennai,Salaried Professional,2020-12-09,UPI,Active
+CUST0115,Kavya Iyer,Senior Citizen,Other,66+,Mangaluru,Homemaker,2024-11-03,ATM,Active
+CUST0116,Sana Reddy,Retail,Female,66+,Thrissur,Retired,2021-05-31,Branch,Active
+CUST0117,Varun Sharma,Student,Male,26-35,Thiruvananthapuram,Government Employee,2022-09-13,UPI,Active
+CUST0118,Ishaan Rao,Small Business,Male,18-25,Thrissur,Government Employee,2022-02-26,ATM,Inactive
+CUST0119,Aditi Das,Salary,Male,51-65,Thrissur,Salaried Professional,2022-01-09,Internet Banking,Active
+CUST0120,Aarav Nair,Retail,Male,26-35,Thrissur,Small Business Owner,2024-09-11,Mobile Banking,Active
+CUST0121,Ishaan Thomas,Self-Employed,Male,36-50,Kozhikode,Government Employee,2024-07-29,Mobile Banking,Active
+CUST0122,Tanvi Joseph,Self-Employed,Female,18-25,Thiruvananthapuram,Homemaker,2019-06-17,Mobile Banking,Active
+CUST0123,Nikhil Menon,Salary,Female,51-65,Bengaluru,Salaried Professional,2024-08-08,Branch,Active
+CUST0124,Priya Bose,Retail,Other,18-25,Mumbai,Salaried Professional,2023-01-11,UPI,Active
+CUST0125,Zoya Menon,Senior Citizen,Female,66+,Mangaluru,Government Employee,2023-02-20,UPI,Active
+CUST0126,Aditya Verma,Salary,Other,51-65,Kozhikode,Salaried Professional,2018-10-29,Branch,Active
+CUST0127,Shreya Pillai,Senior Citizen,Male,66+,Hyderabad,Retired,2024-09-12,UPI,Active
+CUST0128,Sanjay Kumar,Retail,Male,36-50,Mangaluru,Small Business Owner,2024-03-08,UPI,Active
+CUST0129,Riya Verma,Salary,Other,36-50,Bengaluru,Student,2021-07-04,Internet Banking,Active
+CUST0130,Aditya Gupta,Salary,Female,18-25,Chennai,Government Employee,2018-12-16,Branch,Active
+CUST0131,Riya Bose,Small Business,Other,36-50,Coimbatore,Government Employee,2019-05-16,Mobile Banking,Active
+CUST0132,Varun Bhat,Retail,Female,26-35,Kozhikode,Homemaker,2019-03-01,UPI,Active
+CUST0133,Priya Joseph,Salary,Other,36-50,Thrissur,Government Employee,2019-04-16,UPI,Active
+CUST0134,Aarav Fernandes,Self-Employed,Other,36-50,Bengaluru,Salaried Professional,2024-03-30,Branch,Active
+CUST0135,Diya Sharma,Retail,Other,26-35,Coimbatore,Salaried Professional,2018-01-26,Branch,Active
+CUST0136,Rahul Gupta,Retail,Male,36-50,Chennai,Small Business Owner,2020-05-31,ATM,Active
+CUST0137,Aditi Sharma,Self-Employed,Female,36-50,Mumbai,Salaried Professional,2018-12-14,UPI,Active
+CUST0138,Maya Kumar,Student,Other,18-25,Thiruvananthapuram,Student,2022-08-24,UPI,Active
+CUST0139,Aditi Thomas,Student,Male,26-35,Mumbai,Salaried Professional,2021-06-17,Branch,Active
+CUST0140,Neha Verma,Retail,Female,18-25,Kochi,Self-Employed,2020-11-12,UPI,Active
+CUST0141,Tanvi Bose,Salary,Female,36-50,Coimbatore,Government Employee,2023-08-12,UPI,Active
+CUST0142,Varun Gupta,Salary,Other,18-25,Coimbatore,Homemaker,2021-07-06,UPI,Active
+CUST0143,Vikram Rao,Salary,Other,66+,Chennai,Salaried Professional,2019-12-05,UPI,Active
+CUST0144,Rahul Pillai,Salary,Other,26-35,Chennai,Small Business Owner,2018-11-19,ATM,Active
+CUST0145,Ishaan Bose,Salary,Male,18-25,Kozhikode,Small Business Owner,2023-09-20,Branch,Active
+CUST0146,Diya Naidu,Retail,Male,26-35,Mumbai,Government Employee,2018-11-05,UPI,Active
+CUST0147,Nikhil Verma,Small Business,Female,36-50,Mangaluru,Salaried Professional,2025-01-02,UPI,Active
+CUST0148,Shreya Iyer,Self-Employed,Male,36-50,Mangaluru,Self-Employed,2021-12-12,Branch,Active
+CUST0149,Vikram Fernandes,Retail,Other,36-50,Coimbatore,Self-Employed,2019-01-05,UPI,Inactive
+CUST0150,Zoya Kumar,Self-Employed,Male,18-25,Mumbai,Self-Employed,2024-05-30,UPI,Inactive
+CUST0151,Kiran Iyer,Salary,Other,51-65,Kozhikode,Salaried Professional,2021-11-07,ATM,Active
+CUST0152,Pooja Bose,Salary,Male,36-50,Coimbatore,Self-Employed,2019-10-13,Mobile Banking,Active
+CUST0153,Aditya Verma,Retail,Female,36-50,Hyderabad,Homemaker,2021-10-02,ATM,Active
+CUST0154,Arjun Verma,Self-Employed,Female,66+,Mumbai,Homemaker,2024-10-04,Branch,Active
+CUST0155,Arjun Fernandes,Small Business,Other,36-50,Thiruvananthapuram,Student,2022-05-25,UPI,Active
+CUST0156,Aditya Gupta,Retail,Other,18-25,Chennai,Salaried Professional,2023-11-27,ATM,Active
+CUST0157,Ishaan Thomas,Retail,Female,66+,Kozhikode,Salaried Professional,2023-06-15,ATM,Active
+CUST0158,Aditi Verma,Salary,Other,36-50,Kozhikode,Retired,2023-11-27,ATM,Active
+CUST0159,Sanjay Rao,Self-Employed,Female,36-50,Coimbatore,Student,2019-11-10,UPI,Active
+CUST0160,Kavya Kulkarni,Salary,Female,26-35,Bengaluru,Government Employee,2023-01-13,Mobile Banking,Active
+CUST0161,Rohan Rao,Retail,Male,36-50,Coimbatore,Retired,2024-05-25,UPI,Inactive
+CUST0162,Maya Nair,Self-Employed,Other,51-65,Mangaluru,Government Employee,2019-07-21,ATM,Active
+CUST0163,Aditya Patel,Student,Male,18-25,Mangaluru,Retired,2021-03-13,Branch,Active
+CUST0164,Pooja Menon,Small Business,Male,26-35,Kochi,Self-Employed,2023-01-22,UPI,Active
+CUST0165,Nikhil Reddy,Small Business,Other,26-35,Chennai,Government Employee,2018-04-26,Branch,Active
+CUST0166,Priya Naidu,Small Business,Male,36-50,Mumbai,Salaried Professional,2019-07-23,Mobile Banking,Active
+CUST0167,Shreya Gupta,Retail,Female,18-25,Bengaluru,Small Business Owner,2024-10-29,ATM,Active
+CUST0168,Aditya Reddy,Salary,Male,51-65,Mumbai,Retired,2023-02-16,Branch,Active
+CUST0169,Aarav Fernandes,Retail,Male,18-25,Thrissur,Retired,2022-10-25,UPI,Active
+CUST0170,Shreya Kulkarni,Retail,Other,66+,Hyderabad,Retired,2018-10-05,Branch,Active
+CUST0171,Maya Menon,Retail,Male,26-35,Thiruvananthapuram,Student,2022-03-10,ATM,Active
+CUST0172,Arjun Nair,Retail,Male,36-50,Hyderabad,Student,2021-09-23,Mobile Banking,Active
+CUST0173,Zoya Patel,Self-Employed,Female,26-35,Thiruvananthapuram,Homemaker,2023-05-15,Mobile Banking,Active
+CUST0174,Aditi Verma,Retail,Male,18-25,Hyderabad,Self-Employed,2020-03-28,Internet Banking,Active
+CUST0175,Neha Bose,Retail,Female,36-50,Chennai,Student,2020-02-22,Branch,Active
+CUST0176,Nikhil Patel,Small Business,Male,36-50,Mangaluru,Student,2022-05-03,Mobile Banking,Active
+CUST0177,Riya Fernandes,Self-Employed,Female,36-50,Hyderabad,Student,2018-11-20,ATM,Active
+CUST0178,Diya Rao,Student,Male,26-35,Mangaluru,Salaried Professional,2022-10-12,UPI,Active
+CUST0179,Meera Das,Senior Citizen,Male,51-65,Hyderabad,Government Employee,2018-11-04,UPI,Active
+CUST0180,Aditi Sharma,Retail,Female,51-65,Thrissur,Government Employee,2022-11-30,UPI,Active
+CUST0181,Meera Rao,Small Business,Male,18-25,Chennai,Self-Employed,2019-09-21,Mobile Banking,Active
+CUST0182,Kavya Reddy,Salary,Female,26-35,Kozhikode,Self-Employed,2021-02-15,UPI,Active
+CUST0183,Ishaan Fernandes,Retail,Male,36-50,Mangaluru,Small Business Owner,2023-01-02,Branch,Active
+CUST0184,Aditya Verma,Salary,Other,51-65,Chennai,Homemaker,2022-12-29,Branch,Active
+CUST0185,Pooja Bhat,Small Business,Female,51-65,Thiruvananthapuram,Small Business Owner,2019-12-15,Mobile Banking,Active
+CUST0186,Pooja Rao,Salary,Other,26-35,Kozhikode,Retired,2024-06-02,Mobile Banking,Active
+CUST0187,Shreya Gupta,Salary,Male,36-50,Mumbai,Salaried Professional,2023-05-15,Branch,Active
+CUST0188,Pooja Sharma,Retail,Other,26-35,Mumbai,Small Business Owner,2023-10-21,Mobile Banking,Active
+CUST0189,Shreya Sharma,Salary,Male,51-65,Kozhikode,Small Business Owner,2019-05-24,ATM,Active
+CUST0190,Aditya Joseph,Salary,Female,66+,Hyderabad,Student,2021-03-09,Branch,Active
+CUST0191,Varun Shetty,Salary,Female,36-50,Kozhikode,Homemaker,2019-11-22,UPI,Active
+CUST0192,Aarav Iyer,Retail,Female,51-65,Mumbai,Student,2018-06-18,UPI,Active
+CUST0193,Zoya Kulkarni,Salary,Male,36-50,Bengaluru,Self-Employed,2023-08-02,ATM,Active
+CUST0194,Diya Rao,Salary,Male,26-35,Mangaluru,Self-Employed,2018-09-03,ATM,Active
+CUST0195,Rahul Sharma,Retail,Male,36-50,Hyderabad,Retired,2021-11-15,Branch,Active
+CUST0196,Ananya Nair,Retail,Male,26-35,Coimbatore,Government Employee,2019-08-01,UPI,Active
+CUST0197,Varun Verma,Self-Employed,Female,26-35,Kozhikode,Self-Employed,2021-09-03,Internet Banking,Active
+CUST0198,Rahul Bhat,Self-Employed,Male,36-50,Thrissur,Small Business Owner,2019-01-04,UPI,Active
+CUST0199,Neha Kulkarni,Retail,Female,36-50,Thiruvananthapuram,Self-Employed,2023-04-12,Branch,Active
+CUST0200,Rahul Nair,Salary,Other,26-35,Hyderabad,Small Business Owner,2018-07-05,ATM,Active
+CUST0201,Maya Fernandes,Salary,Other,26-35,Mumbai,Salaried Professional,2024-03-02,Branch,Active
+CUST0202,Pooja Sharma,Salary,Female,66+,Mumbai,Retired,2024-04-03,UPI,Active
+CUST0203,Shreya Rao,Retail,Female,36-50,Mumbai,Retired,2023-04-25,Branch,Active
+CUST0204,Sanjay Pillai,Retail,Other,26-35,Chennai,Retired,2024-11-30,Mobile Banking,Active
+CUST0205,Nikhil Reddy,Student,Male,18-25,Mumbai,Student,2022-02-17,Mobile Banking,Active
+CUST0206,Zoya Shetty,Student,Other,18-25,Thrissur,Homemaker,2020-12-23,Branch,Active
+CUST0207,Arjun Thomas,Salary,Female,36-50,Mumbai,Homemaker,2022-04-07,Branch,Active
+CUST0208,Riya Bhat,Retail,Other,26-35,Mangaluru,Government Employee,2020-04-15,Mobile Banking,Active
+CUST0209,Meera Naidu,Student,Other,26-35,Coimbatore,Student,2021-08-24,Internet Banking,Active
+CUST0210,Vikram Naidu,Salary,Female,36-50,Thrissur,Student,2020-12-18,UPI,Active
+CUST0211,Kiran Kumar,Small Business,Other,26-35,Mangaluru,Student,2021-03-29,UPI,Active
+CUST0212,Ananya Shetty,Small Business,Other,36-50,Hyderabad,Self-Employed,2021-03-24,Mobile Banking,Active
+CUST0213,Neha Nair,Salary,Male,36-50,Thiruvananthapuram,Student,2019-08-23,Mobile Banking,Active
+CUST0214,Maya Kulkarni,Self-Employed,Other,26-35,Bengaluru,Small Business Owner,2024-01-16,Branch,Active
+CUST0215,Kavya Thomas,Retail,Female,18-25,Thiruvananthapuram,Self-Employed,2023-12-16,ATM,Active
+CUST0216,Riya Naidu,Student,Male,26-35,Thrissur,Government Employee,2019-10-09,Internet Banking,Active
+CUST0217,Kavya Kulkarni,Student,Other,18-25,Kochi,Small Business Owner,2024-06-09,UPI,Active
+CUST0218,Sana Patel,Small Business,Other,18-25,Bengaluru,Salaried Professional,2022-06-15,Branch,Active
+CUST0219,Rohan Kulkarni,Retail,Other,66+,Mangaluru,Small Business Owner,2021-03-11,Mobile Banking,Active
+CUST0220,Sanjay Rao,Retail,Other,18-25,Bengaluru,Homemaker,2019-10-28,Branch,Active
+CUST0221,Diya Fernandes,Self-Employed,Other,36-50,Coimbatore,Government Employee,2020-03-02,UPI,Active
+CUST0222,Sana Verma,Salary,Female,18-25,Kochi,Student,2019-07-30,ATM,Active
+CUST0223,Sanjay Shetty,Retail,Female,26-35,Bengaluru,Homemaker,2024-07-13,ATM,Active
+CUST0224,Meera Bhat,Student,Other,18-25,Bengaluru,Homemaker,2022-07-19,Branch,Active
+CUST0225,Arjun Naidu,Retail,Female,36-50,Mangaluru,Homemaker,2020-06-16,Internet Banking,Active
+CUST0226,Priya Thomas,Student,Other,26-35,Mumbai,Government Employee,2020-06-13,Mobile Banking,Active
+CUST0227,Ananya Nair,Salary,Other,26-35,Hyderabad,Small Business Owner,2024-04-29,UPI,Active
+CUST0228,Meera Kumar,Retail,Other,36-50,Mumbai,Self-Employed,2019-04-22,Branch,Active
+CUST0229,Riya Rao,Self-Employed,Other,26-35,Kochi,Retired,2023-10-04,UPI,Active
+CUST0230,Sanjay Kumar,Self-Employed,Other,26-35,Thiruvananthapuram,Salaried Professional,2018-01-13,UPI,Active
+CUST0231,Aditi Pillai,Senior Citizen,Male,51-65,Kozhikode,Government Employee,2023-04-18,Branch,Active
+CUST0232,Rahul Rao,Self-Employed,Male,66+,Coimbatore,Salaried Professional,2022-03-14,UPI,Active
+CUST0233,Ananya Patel,Salary,Other,36-50,Coimbatore,Retired,2021-11-25,Branch,Inactive
+CUST0234,Rohan Kulkarni,Self-Employed,Male,36-50,Hyderabad,Self-Employed,2021-05-07,Mobile Banking,Active
+CUST0235,Aditi Gupta,Salary,Other,26-35,Kochi,Small Business Owner,2019-04-08,ATM,Active
+CUST0236,Kavya Nair,Retail,Male,36-50,Mangaluru,Small Business Owner,2018-07-19,UPI,Active
+CUST0237,Kavya Shetty,Self-Employed,Male,18-25,Mumbai,Retired,2021-03-30,Mobile Banking,Active
+CUST0238,Kavya Gupta,Retail,Male,51-65,Bengaluru,Salaried Professional,2023-11-06,UPI,Active
+CUST0239,Tanvi Naidu,Self-Employed,Female,26-35,Chennai,Homemaker,2022-10-16,UPI,Active
+CUST0240,Neha Das,Retail,Female,26-35,Hyderabad,Self-Employed,2019-09-04,ATM,Active
+CUST0241,Aditi Kulkarni,Self-Employed,Male,18-25,Coimbatore,Retired,2023-03-12,UPI,Active
+CUST0242,Rohan Bose,Retail,Female,26-35,Hyderabad,Homemaker,2018-11-20,Mobile Banking,Active
+CUST0243,Aditya Kumar,Salary,Other,36-50,Hyderabad,Small Business Owner,2018-06-11,UPI,Active
+CUST0244,Ishaan Kumar,Retail,Other,66+,Thiruvananthapuram,Homemaker,2018-03-04,Internet Banking,Active
+CUST0245,Rahul Thomas,Retail,Other,36-50,Chennai,Government Employee,2020-04-17,ATM,Active
+CUST0246,Sana Rao,Student,Female,18-25,Mangaluru,Government Employee,2023-10-02,Mobile Banking,Active
+CUST0247,Kavya Sharma,Salary,Female,26-35,Bengaluru,Retired,2024-04-23,Internet Banking,Active
+CUST0248,Kavya Das,Salary,Other,26-35,Thrissur,Self-Employed,2021-09-13,UPI,Inactive
+CUST0249,Sanjay Naidu,Retail,Male,36-50,Kozhikode,Homemaker,2023-06-25,Mobile Banking,Active
+CUST0250,Zoya Nair,Self-Employed,Other,36-50,Kochi,Government Employee,2024-01-30,Mobile Banking,Inactive
+CUST0251,Zoya Thomas,Student,Female,18-25,Kozhikode,Salaried Professional,2019-07-18,ATM,Active
+CUST0252,Sana Naidu,Retail,Female,36-50,Kochi,Retired,2024-11-30,UPI,Active
+CUST0253,Aarav Bhat,Salary,Other,26-35,Coimbatore,Government Employee,2021-03-20,Internet Banking,Active
+CUST0254,Ishaan Fernandes,Small Business,Other,36-50,Bengaluru,Government Employee,2020-09-14,ATM,Active
+CUST0255,Varun Thomas,Retail,Other,66+,Thrissur,Student,2023-02-24,UPI,Active
+CUST0256,Rahul Das,Student,Male,18-25,Hyderabad,Self-Employed,2019-01-18,Branch,Active
+CUST0257,Zoya Verma,Retail,Other,36-50,Thiruvananthapuram,Retired,2022-11-13,Mobile Banking,Active
+CUST0258,Sana Joseph,Small Business,Female,36-50,Thiruvananthapuram,Homemaker,2024-05-10,Mobile Banking,Active
+CUST0259,Ishaan Shetty,Senior Citizen,Female,66+,Coimbatore,Salaried Professional,2018-03-06,ATM,Active
+CUST0260,Priya Sharma,Senior Citizen,Other,66+,Thiruvananthapuram,Retired,2022-04-22,UPI,Active
+CUST0261,Nikhil Fernandes,Retail,Other,26-35,Mumbai,Self-Employed,2018-11-08,Internet Banking,Active
+CUST0262,Kavya Bose,Student,Other,18-25,Coimbatore,Self-Employed,2023-07-03,Branch,Active
+CUST0263,Kavya Iyer,Salary,Female,36-50,Bengaluru,Small Business Owner,2021-04-24,ATM,Active
+CUST0264,Ananya Iyer,Retail,Female,26-35,Bengaluru,Self-Employed,2022-01-17,ATM,Active
+CUST0265,Tanvi Kulkarni,Retail,Other,26-35,Coimbatore,Salaried Professional,2023-01-13,Branch,Active
+CUST0266,Rahul Menon,Retail,Male,36-50,Coimbatore,Self-Employed,2021-08-21,Mobile Banking,Active
+CUST0267,Shreya Patel,Senior Citizen,Other,51-65,Coimbatore,Small Business Owner,2024-05-31,Branch,Active
+CUST0268,Maya Gupta,Salary,Male,18-25,Mangaluru,Government Employee,2022-11-16,Branch,Active
+CUST0269,Vikram Kumar,Retail,Male,36-50,Thiruvananthapuram,Small Business Owner,2024-08-29,ATM,Inactive
+CUST0270,Rohan Verma,Retail,Male,36-50,Mumbai,Small Business Owner,2021-09-11,ATM,Active
+CUST0271,Nikhil Pillai,Student,Other,18-25,Mangaluru,Retired,2022-06-20,Mobile Banking,Active
+CUST0272,Ananya Shetty,Retail,Female,51-65,Mumbai,Retired,2022-02-04,Branch,Active
+CUST0273,Rohan Pillai,Retail,Other,36-50,Thiruvananthapuram,Government Employee,2020-05-08,Mobile Banking,Active
+CUST0274,Maya Sharma,Student,Other,18-25,Coimbatore,Government Employee,2020-09-18,ATM,Active
+CUST0275,Aditi Bose,Senior Citizen,Other,66+,Hyderabad,Retired,2024-02-05,UPI,Active
+CUST0276,Diya Fernandes,Self-Employed,Female,36-50,Mumbai,Homemaker,2021-12-25,UPI,Active
+CUST0277,Ananya Menon,Self-Employed,Female,66+,Bengaluru,Small Business Owner,2022-10-30,UPI,Active
+CUST0278,Rahul Rao,Senior Citizen,Other,66+,Mumbai,Homemaker,2022-03-13,UPI,Active
+CUST0279,Aditya Reddy,Retail,Other,18-25,Kozhikode,Student,2022-08-31,ATM,Active
+CUST0280,Ananya Rao,Retail,Other,36-50,Mangaluru,Student,2023-05-05,Branch,Active
+CUST0281,Meera Patel,Student,Other,18-25,Thrissur,Retired,2019-03-24,Branch,Active
+CUST0282,Zoya Patel,Senior Citizen,Female,51-65,Coimbatore,Self-Employed,2022-07-18,Branch,Active
+CUST0283,Aarav Kumar,Retail,Female,36-50,Bengaluru,Government Employee,2022-05-12,UPI,Active
+CUST0284,Nikhil Kumar,Senior Citizen,Male,51-65,Thiruvananthapuram,Student,2022-02-07,UPI,Active
+CUST0285,Vikram Das,Small Business,Other,26-35,Thiruvananthapuram,Student,2022-05-11,ATM,Active
+CUST0286,Vikram Shetty,Retail,Female,36-50,Kozhikode,Student,2021-05-03,Branch,Active
+CUST0287,Rahul Gupta,Retail,Other,36-50,Kozhikode,Retired,2023-09-24,ATM,Active
+CUST0288,Tanvi Patel,Student,Male,26-35,Bengaluru,Small Business Owner,2019-12-11,Branch,Active
+CUST0289,Arjun Kumar,Senior Citizen,Male,51-65,Hyderabad,Retired,2023-06-08,UPI,Active
+CUST0290,Sana Patel,Salary,Female,36-50,Mumbai,Salaried Professional,2022-12-24,Mobile Banking,Active
+CUST0291,Diya Rao,Retail,Other,26-35,Mangaluru,Retired,2021-03-28,UPI,Active
+CUST0292,Tanvi Nair,Retail,Other,36-50,Mangaluru,Retired,2022-02-11,ATM,Active
+CUST0293,Neha Nair,Self-Employed,Male,36-50,Bengaluru,Student,2020-10-10,Mobile Banking,Active
+CUST0294,Ishaan Shetty,Self-Employed,Other,18-25,Chennai,Government Employee,2020-08-28,UPI,Active
+CUST0295,Ishaan Nair,Retail,Other,18-25,Chennai,Retired,2020-04-26,ATM,Active
+CUST0296,Varun Joseph,Retail,Other,36-50,Thiruvananthapuram,Small Business Owner,2021-03-31,Internet Banking,Active
+CUST0297,Kiran Sharma,Small Business,Female,66+,Kozhikode,Homemaker,2019-06-04,ATM,Active
+CUST0298,Varun Joseph,Self-Employed,Other,26-35,Coimbatore,Self-Employed,2019-08-06,UPI,Active
+CUST0299,Sanjay Joseph,Small Business,Other,18-25,Chennai,Self-Employed,2023-10-13,Internet Banking,Active
+CUST0300,Sanjay Rao,Retail,Other,36-50,Chennai,Government Employee,2019-01-17,Branch,Active
+CUST0301,Sana Joseph,Retail,Male,26-35,Bengaluru,Student,2020-05-17,UPI,Active
+CUST0302,Aditi Reddy,Self-Employed,Other,51-65,Mangaluru,Salaried Professional,2018-07-18,Branch,Active
+CUST0303,Ishaan Sharma,Salary,Other,18-25,Bengaluru,Small Business Owner,2022-10-19,Mobile Banking,Active
+CUST0304,Pooja Patel,Retail,Female,26-35,Coimbatore,Homemaker,2018-12-04,ATM,Active
+CUST0305,Aarav Kumar,Retail,Male,36-50,Thiruvananthapuram,Small Business Owner,2019-01-25,UPI,Active
+CUST0306,Ananya Gupta,Salary,Other,18-25,Kozhikode,Self-Employed,2021-11-08,Branch,Active
+CUST0307,Pooja Pillai,Self-Employed,Female,18-25,Coimbatore,Government Employee,2021-07-07,Mobile Banking,Active
+CUST0308,Varun Menon,Student,Other,18-25,Kozhikode,Self-Employed,2023-12-13,ATM,Active
+CUST0309,Meera Rao,Self-Employed,Female,51-65,Thiruvananthapuram,Salaried Professional,2024-11-28,Branch,Active
+CUST0310,Nikhil Sharma,Self-Employed,Female,26-35,Bengaluru,Homemaker,2022-10-25,Branch,Active
+CUST0311,Ishaan Bhat,Senior Citizen,Other,51-65,Hyderabad,Small Business Owner,2021-05-20,UPI,Active
+CUST0312,Sana Das,Retail,Female,51-65,Thrissur,Self-Employed,2020-09-07,UPI,Active
+CUST0313,Nikhil Sharma,Small Business,Male,18-25,Mumbai,Self-Employed,2022-01-19,ATM,Active
+CUST0314,Aarav Shetty,Self-Employed,Female,66+,Kochi,Student,2018-10-26,ATM,Active
+CUST0315,Zoya Bhat,Small Business,Male,26-35,Coimbatore,Homemaker,2021-03-19,UPI,Active
+CUST0316,Neha Iyer,Salary,Other,26-35,Thrissur,Government Employee,2018-12-09,Branch,Active
+CUST0317,Kiran Gupta,Senior Citizen,Other,51-65,Thrissur,Salaried Professional,2021-06-24,ATM,Active
+CUST0318,Neha Patel,Retail,Female,36-50,Kochi,Homemaker,2018-08-14,Branch,Active
+CUST0319,Sanjay Joseph,Salary,Female,26-35,Chennai,Small Business Owner,2023-10-20,UPI,Active
+CUST0320,Nikhil Gupta,Self-Employed,Male,18-25,Hyderabad,Salaried Professional,2018-05-01,ATM,Inactive
+CUST0321,Aditi Naidu,Student,Other,26-35,Kozhikode,Student,2022-01-15,Branch,Active
+CUST0322,Kavya Bhat,Small Business,Female,36-50,Kochi,Government Employee,2019-04-18,Mobile Banking,Active
+CUST0323,Diya Nair,Salary,Other,26-35,Coimbatore,Small Business Owner,2019-09-07,ATM,Active
+CUST0324,Varun Bose,Self-Employed,Female,26-35,Hyderabad,Homemaker,2018-11-16,Mobile Banking,Active
+CUST0325,Aditya Rao,Self-Employed,Male,66+,Bengaluru,Student,2022-07-01,Branch,Active
+CUST0326,Sanjay Fernandes,Salary,Female,26-35,Mangaluru,Student,2021-05-29,UPI,Active
+CUST0327,Priya Thomas,Self-Employed,Female,26-35,Kochi,Self-Employed,2024-02-17,Branch,Active
+CUST0328,Aarav Das,Student,Other,18-25,Bengaluru,Salaried Professional,2021-10-04,ATM,Inactive
+CUST0329,Kiran Joseph,Salary,Female,66+,Kochi,Small Business Owner,2019-08-07,Mobile Banking,Active
+CUST0330,Varun Reddy,Student,Other,26-35,Kozhikode,Homemaker,2018-12-14,Mobile Banking,Active
+CUST0331,Neha Joseph,Senior Citizen,Male,51-65,Coimbatore,Homemaker,2020-08-27,Mobile Banking,Active
+CUST0332,Arjun Shetty,Salary,Female,26-35,Kozhikode,Salaried Professional,2020-04-10,Branch,Active
+CUST0333,Rohan Pillai,Salary,Male,36-50,Bengaluru,Government Employee,2020-04-30,Branch,Active
+CUST0334,Aditi Kumar,Student,Male,26-35,Kozhikode,Salaried Professional,2024-10-07,UPI,Inactive
+CUST0335,Maya Patel,Salary,Female,18-25,Coimbatore,Government Employee,2021-05-09,UPI,Active
+CUST0336,Ananya Menon,Retail,Female,26-35,Thrissur,Small Business Owner,2019-07-27,Branch,Active
+CUST0337,Varun Joseph,Student,Female,18-25,Kochi,Salaried Professional,2024-07-13,Branch,Active
+CUST0338,Ananya Nair,Self-Employed,Male,18-25,Kochi,Small Business Owner,2021-09-20,Mobile Banking,Active
+CUST0339,Meera Gupta,Self-Employed,Female,36-50,Chennai,Small Business Owner,2022-04-17,Mobile Banking,Active
+CUST0340,Vikram Fernandes,Salary,Female,18-25,Bengaluru,Self-Employed,2024-11-20,UPI,Active
+CUST0341,Riya Kumar,Retail,Other,26-35,Hyderabad,Small Business Owner,2019-07-17,UPI,Active
+CUST0342,Sana Kulkarni,Self-Employed,Male,66+,Chennai,Retired,2022-01-10,UPI,Active
+CUST0343,Aarav Joseph,Retail,Female,26-35,Mangaluru,Retired,2020-06-16,ATM,Active
+CUST0344,Meera Thomas,Retail,Male,26-35,Hyderabad,Government Employee,2020-10-12,Mobile Banking,Active
+CUST0345,Rahul Bose,Self-Employed,Female,66+,Kozhikode,Small Business Owner,2024-06-16,UPI,Active
+CUST0346,Varun Shetty,Student,Female,18-25,Mumbai,Small Business Owner,2021-12-11,Mobile Banking,Active
+CUST0347,Sana Nair,Small Business,Female,36-50,Kochi,Small Business Owner,2019-12-21,UPI,Active
+CUST0348,Ishaan Sharma,Salary,Male,26-35,Kozhikode,Government Employee,2024-11-20,Mobile Banking,Active
+CUST0349,Priya Reddy,Retail,Other,36-50,Chennai,Salaried Professional,2019-08-04,ATM,Inactive
+CUST0350,Nikhil Sharma,Salary,Female,18-25,Coimbatore,Government Employee,2021-05-21,UPI,Active
+CUST0351,Kiran Fernandes,Retail,Male,36-50,Thrissur,Homemaker,2024-04-20,UPI,Active
+CUST0352,Diya Menon,Retail,Other,36-50,Mumbai,Self-Employed,2019-06-06,Mobile Banking,Active
+CUST0353,Kavya Shetty,Senior Citizen,Female,66+,Mangaluru,Small Business Owner,2024-11-09,ATM,Active
+CUST0354,Kiran Verma,Salary,Male,26-35,Kochi,Student,2018-12-30,ATM,Active
+CUST0355,Aditi Das,Salary,Male,51-65,Coimbatore,Small Business Owner,2018-01-06,Mobile Banking,Active
+CUST0356,Sana Shetty,Salary,Other,36-50,Thrissur,Small Business Owner,2019-02-20,UPI,Active
+CUST0357,Ananya Iyer,Retail,Male,18-25,Kozhikode,Self-Employed,2020-12-05,Branch,Active
+CUST0358,Vikram Fernandes,Small Business,Male,66+,Kochi,Self-Employed,2021-10-16,Internet Banking,Active
+CUST0359,Nikhil Kumar,Small Business,Female,26-35,Coimbatore,Homemaker,2019-02-19,UPI,Active
+CUST0360,Ananya Nair,Senior Citizen,Male,66+,Mumbai,Retired,2020-08-30,Mobile Banking,Active
+CUST0361,Meera Fernandes,Salary,Male,26-35,Thrissur,Salaried Professional,2021-04-21,Branch,Active
+CUST0362,Neha Das,Retail,Male,18-25,Mangaluru,Homemaker,2019-04-19,ATM,Active
+CUST0363,Pooja Patel,Salary,Male,26-35,Kochi,Student,2022-04-12,UPI,Active
+CUST0364,Priya Reddy,Self-Employed,Female,36-50,Chennai,Government Employee,2019-09-12,UPI,Inactive
+CUST0365,Riya Kulkarni,Senior Citizen,Other,66+,Mangaluru,Retired,2023-11-11,Mobile Banking,Active
+CUST0366,Shreya Shetty,Retail,Other,51-65,Mumbai,Homemaker,2018-05-23,Internet Banking,Active
+CUST0367,Ishaan Kumar,Small Business,Female,26-35,Kochi,Self-Employed,2019-11-16,Branch,Active
+CUST0368,Vikram Joseph,Retail,Male,51-65,Thiruvananthapuram,Salaried Professional,2019-08-29,ATM,Active
+CUST0369,Aarav Fernandes,Retail,Other,26-35,Hyderabad,Government Employee,2023-02-20,UPI,Active
+CUST0370,Ananya Shetty,Retail,Female,36-50,Bengaluru,Government Employee,2019-02-15,UPI,Active
+CUST0371,Varun Fernandes,Salary,Male,26-35,Kochi,Small Business Owner,2023-06-12,ATM,Active
+CUST0372,Nikhil Thomas,Senior Citizen,Female,51-65,Mangaluru,Student,2022-06-10,Mobile Banking,Active
+CUST0373,Sana Reddy,Self-Employed,Female,26-35,Kozhikode,Student,2021-02-22,Internet Banking,Active
+CUST0374,Vikram Iyer,Self-Employed,Female,26-35,Mangaluru,Small Business Owner,2022-09-04,Mobile Banking,Active
+CUST0375,Aditi Bhat,Salary,Female,36-50,Thiruvananthapuram,Student,2022-03-12,UPI,Active
+CUST0376,Aarav Patel,Self-Employed,Female,36-50,Thrissur,Government Employee,2024-05-18,Branch,Active
+CUST0377,Maya Bose,Retail,Male,26-35,Hyderabad,Self-Employed,2020-03-26,UPI,Active
+CUST0378,Rohan Patel,Retail,Male,26-35,Mumbai,Retired,2024-08-30,ATM,Active
+CUST0379,Neha Menon,Small Business,Male,36-50,Kochi,Small Business Owner,2019-01-06,Mobile Banking,Active
+CUST0380,Meera Kumar,Retail,Male,26-35,Coimbatore,Retired,2020-07-11,Branch,Active
+CUST0381,Zoya Patel,Self-Employed,Other,18-25,Kochi,Small Business Owner,2019-06-26,ATM,Active
+CUST0382,Riya Das,Retail,Male,66+,Mangaluru,Student,2021-02-01,ATM,Active
+CUST0383,Ananya Menon,Salary,Other,36-50,Chennai,Retired,2024-07-22,UPI,Active
+CUST0384,Nikhil Joseph,Retail,Other,18-25,Chennai,Government Employee,2018-09-19,ATM,Active
+CUST0385,Arjun Bhat,Small Business,Female,36-50,Kochi,Government Employee,2020-02-11,Mobile Banking,Active
+CUST0386,Sanjay Menon,Salary,Other,26-35,Mangaluru,Student,2019-07-28,ATM,Active
+CUST0387,Ishaan Verma,Salary,Other,18-25,Thrissur,Homemaker,2024-06-01,UPI,Active
+CUST0388,Neha Patel,Small Business,Other,36-50,Hyderabad,Small Business Owner,2023-09-09,ATM,Active
+CUST0389,Priya Patel,Self-Employed,Other,36-50,Chennai,Homemaker,2024-04-08,Branch,Active
+CUST0390,Pooja Joseph,Self-Employed,Other,26-35,Bengaluru,Self-Employed,2021-09-19,Mobile Banking,Active
+CUST0391,Aditya Naidu,Self-Employed,Female,36-50,Hyderabad,Salaried Professional,2024-12-17,Mobile Banking,Active
+CUST0392,Arjun Kumar,Retail,Male,18-25,Coimbatore,Retired,2019-09-10,Mobile Banking,Inactive
+CUST0393,Priya Iyer,Retail,Male,51-65,Chennai,Homemaker,2020-01-09,Internet Banking,Active
+CUST0394,Priya Patel,Retail,Other,26-35,Kozhikode,Self-Employed,2020-05-07,Mobile Banking,Active
+CUST0395,Rahul Gupta,Retail,Male,26-35,Coimbatore,Salaried Professional,2022-10-25,Branch,Active
+CUST0396,Priya Bhat,Salary,Female,18-25,Kochi,Homemaker,2021-08-12,Branch,Active
+CUST0397,Arjun Reddy,Retail,Male,51-65,Hyderabad,Retired,2021-07-02,ATM,Active
+CUST0398,Sanjay Bhat,Retail,Other,66+,Hyderabad,Student,2023-02-11,UPI,Active
+CUST0399,Pooja Kumar,Retail,Female,66+,Coimbatore,Salaried Professional,2023-07-01,ATM,Active
+CUST0400,Shreya Patel,Retail,Female,36-50,Chennai,Homemaker,2024-08-12,UPI,Active
+CUST0401,Vikram Nair,Self-Employed,Other,26-35,Kochi,Homemaker,2023-12-31,Branch,Active
+CUST0402,Rahul Reddy,Retail,Other,18-25,Bengaluru,Self-Employed,2022-12-25,UPI,Active
+CUST0403,Meera Bhat,Student,Male,18-25,Mumbai,Retired,2019-02-18,UPI,Active
+CUST0404,Ananya Pillai,Small Business,Female,36-50,Thiruvananthapuram,Self-Employed,2024-12-05,Branch,Active
+CUST0405,Pooja Gupta,Retail,Male,36-50,Kozhikode,Salaried Professional,2020-04-06,UPI,Active
+CUST0406,Aarav Iyer,Student,Female,18-25,Mumbai,Homemaker,2018-01-12,UPI,Inactive
+CUST0407,Maya Thomas,Self-Employed,Male,18-25,Bengaluru,Student,2019-02-19,UPI,Active
+CUST0408,Pooja Verma,Retail,Male,18-25,Thiruvananthapuram,Salaried Professional,2021-04-05,Mobile Banking,Active
+CUST0409,Nikhil Bose,Retail,Male,18-25,Mumbai,Student,2019-11-30,Mobile Banking,Active
+CUST0410,Rahul Rao,Self-Employed,Male,26-35,Coimbatore,Homemaker,2022-06-30,Mobile Banking,Active
+CUST0411,Kiran Nair,Student,Female,18-25,Thiruvananthapuram,Self-Employed,2019-06-27,Mobile Banking,Active
+CUST0412,Vikram Menon,Senior Citizen,Other,66+,Kozhikode,Self-Employed,2022-01-08,Mobile Banking,Active
+CUST0413,Zoya Verma,Salary,Female,18-25,Hyderabad,Government Employee,2020-12-07,UPI,Active
+CUST0414,Shreya Bhat,Retail,Other,66+,Mumbai,Salaried Professional,2021-10-17,UPI,Active
+CUST0415,Arjun Kulkarni,Salary,Other,36-50,Kochi,Salaried Professional,2022-04-26,UPI,Active
+CUST0416,Aditya Naidu,Self-Employed,Male,51-65,Thrissur,Student,2019-11-09,Internet Banking,Active
+CUST0417,Kavya Iyer,Retail,Male,36-50,Mangaluru,Government Employee,2022-07-10,UPI,Active
+CUST0418,Sanjay Menon,Salary,Female,26-35,Coimbatore,Self-Employed,2023-07-31,Branch,Active
+CUST0419,Zoya Pillai,Self-Employed,Other,51-65,Hyderabad,Small Business Owner,2024-12-10,UPI,Active
+CUST0420,Rohan Verma,Salary,Other,51-65,Mumbai,Retired,2020-07-02,UPI,Active
+CUST0421,Aarav Verma,Student,Male,26-35,Bengaluru,Retired,2020-06-27,UPI,Active
+CUST0422,Kiran Gupta,Retail,Female,26-35,Bengaluru,Retired,2019-07-30,Branch,Active
+CUST0423,Kiran Verma,Self-Employed,Female,26-35,Coimbatore,Salaried Professional,2020-02-20,Mobile Banking,Active
+CUST0424,Meera Shetty,Senior Citizen,Other,66+,Kozhikode,Self-Employed,2023-02-17,Branch,Active
+CUST0425,Priya Patel,Senior Citizen,Other,66+,Mumbai,Small Business Owner,2023-09-14,UPI,Active
+CUST0426,Shreya Das,Salary,Male,36-50,Mumbai,Homemaker,2021-08-11,Mobile Banking,Active
+CUST0427,Arjun Sharma,Small Business,Male,66+,Mumbai,Homemaker,2023-01-29,Mobile Banking,Active
+CUST0428,Kiran Kulkarni,Self-Employed,Other,36-50,Thrissur,Small Business Owner,2021-07-09,ATM,Active
+CUST0429,Shreya Kulkarni,Student,Other,18-25,Chennai,Homemaker,2019-12-30,Branch,Active
+CUST0430,Meera Kulkarni,Salary,Male,36-50,Coimbatore,Government Employee,2022-09-06,Branch,Active
+CUST0431,Ishaan Joseph,Salary,Female,18-25,Bengaluru,Homemaker,2018-08-20,ATM,Active
+CUST0432,Pooja Rao,Student,Female,26-35,Mumbai,Government Employee,2018-05-13,UPI,Active
+CUST0433,Kavya Bhat,Retail,Other,36-50,Bengaluru,Homemaker,2022-05-12,UPI,Active
+CUST0434,Tanvi Nair,Salary,Female,66+,Bengaluru,Small Business Owner,2021-07-04,UPI,Active
+CUST0435,Kiran Bose,Self-Employed,Other,51-65,Hyderabad,Homemaker,2025-02-08,UPI,Active
+CUST0436,Meera Iyer,Small Business,Female,26-35,Kozhikode,Homemaker,2019-12-28,UPI,Active
+CUST0437,Diya Shetty,Salary,Male,36-50,Kochi,Student,2019-06-17,UPI,Active
+CUST0438,Aditi Fernandes,Retail,Other,51-65,Bengaluru,Self-Employed,2024-09-10,Mobile Banking,Active
+CUST0439,Kavya Patel,Retail,Other,36-50,Thiruvananthapuram,Government Employee,2023-11-23,UPI,Active
+CUST0440,Ishaan Verma,Salary,Male,18-25,Chennai,Student,2020-06-25,ATM,Active
+CUST0441,Ananya Bose,Salary,Male,66+,Thrissur,Homemaker,2018-02-06,UPI,Active
+CUST0442,Rahul Reddy,Small Business,Male,36-50,Bengaluru,Retired,2021-08-07,UPI,Active
+CUST0443,Shreya Rao,Salary,Male,36-50,Kochi,Student,2023-10-08,Mobile Banking,Active
+CUST0444,Priya Kulkarni,Salary,Other,66+,Kochi,Homemaker,2019-11-17,Branch,Active
+CUST0445,Ananya Kumar,Self-Employed,Other,51-65,Coimbatore,Homemaker,2022-10-04,Mobile Banking,Active
+CUST0446,Aditi Iyer,Student,Female,26-35,Kochi,Small Business Owner,2021-09-20,Mobile Banking,Active
+CUST0447,Rahul Rao,Senior Citizen,Other,66+,Coimbatore,Self-Employed,2022-07-28,ATM,Active
+CUST0448,Aditya Shetty,Retail,Female,18-25,Thiruvananthapuram,Student,2024-12-07,Mobile Banking,Active
+CUST0449,Neha Rao,Self-Employed,Male,26-35,Coimbatore,Government Employee,2018-12-21,UPI,Active
+CUST0450,Tanvi Pillai,Salary,Other,18-25,Kozhikode,Student,2022-05-21,UPI,Active
+CUST0451,Aarav Kulkarni,Self-Employed,Other,36-50,Kozhikode,Salaried Professional,2022-03-09,Branch,Active
+CUST0452,Neha Kumar,Salary,Other,36-50,Chennai,Small Business Owner,2018-12-15,UPI,Active
+CUST0453,Vikram Joseph,Salary,Female,26-35,Thiruvananthapuram,Small Business Owner,2020-06-23,UPI,Active
+CUST0454,Rohan Kulkarni,Retail,Female,36-50,Bengaluru,Homemaker,2024-02-27,Branch,Active
+CUST0455,Pooja Sharma,Self-Employed,Other,36-50,Thrissur,Salaried Professional,2021-09-17,ATM,Active
+CUST0456,Vikram Pillai,Retail,Other,36-50,Mumbai,Small Business Owner,2021-09-06,UPI,Active
+CUST0457,Nikhil Thomas,Retail,Female,26-35,Coimbatore,Student,2018-01-20,Mobile Banking,Active
+CUST0458,Rohan Bose,Self-Employed,Male,51-65,Mangaluru,Retired,2023-03-11,Branch,Active
+CUST0459,Tanvi Kumar,Retail,Male,26-35,Thiruvananthapuram,Homemaker,2019-07-28,Branch,Active
+CUST0460,Varun Das,Salary,Other,18-25,Thrissur,Salaried Professional,2024-07-11,UPI,Active
+CUST0461,Pooja Das,Small Business,Female,36-50,Mumbai,Homemaker,2019-09-01,Mobile Banking,Active
+CUST0462,Shreya Menon,Salary,Other,18-25,Thrissur,Government Employee,2022-01-30,Internet Banking,Inactive
+CUST0463,Diya Patel,Student,Other,18-25,Mumbai,Homemaker,2023-01-02,Mobile Banking,Active
+CUST0464,Kavya Naidu,Self-Employed,Female,51-65,Thiruvananthapuram,Student,2018-06-15,ATM,Active
+CUST0465,Rahul Naidu,Retail,Male,51-65,Kochi,Salaried Professional,2022-01-19,Internet Banking,Active
+CUST0466,Varun Kulkarni,Student,Other,18-25,Kozhikode,Self-Employed,2020-12-14,UPI,Active
+CUST0467,Rahul Thomas,Student,Other,26-35,Coimbatore,Student,2020-10-27,Mobile Banking,Active
+CUST0468,Shreya Sharma,Self-Employed,Male,51-65,Kozhikode,Small Business Owner,2018-01-28,Branch,Active
+CUST0469,Vikram Reddy,Retail,Other,26-35,Thrissur,Self-Employed,2022-01-23,Mobile Banking,Active
+CUST0470,Varun Patel,Salary,Other,36-50,Coimbatore,Salaried Professional,2020-05-13,ATM,Active
+CUST0471,Arjun Nair,Senior Citizen,Female,51-65,Bengaluru,Small Business Owner,2024-06-02,UPI,Active
+CUST0472,Aditya Kumar,Small Business,Male,36-50,Mumbai,Self-Employed,2021-03-07,Mobile Banking,Active
+CUST0473,Priya Patel,Self-Employed,Other,36-50,Hyderabad,Student,2024-07-14,Branch,Active
+CUST0474,Kavya Das,Small Business,Male,36-50,Kozhikode,Salaried Professional,2018-10-09,Branch,Active
+CUST0475,Vikram Reddy,Small Business,Female,36-50,Mangaluru,Retired,2019-09-05,UPI,Active
+CUST0476,Sana Sharma,Salary,Other,36-50,Hyderabad,Government Employee,2019-01-17,Branch,Active
+CUST0477,Aditi Bhat,Student,Male,18-25,Thrissur,Government Employee,2022-02-26,UPI,Active
+CUST0478,Ananya Gupta,Salary,Female,51-65,Bengaluru,Self-Employed,2024-06-17,Mobile Banking,Active
+CUST0479,Riya Joseph,Retail,Female,36-50,Kochi,Homemaker,2024-02-06,UPI,Active
+CUST0480,Zoya Kumar,Salary,Other,36-50,Chennai,Self-Employed,2022-03-17,ATM,Active
+CUST0481,Varun Bose,Student,Other,26-35,Bengaluru,Homemaker,2022-10-01,ATM,Active
+CUST0482,Tanvi Kulkarni,Senior Citizen,Male,51-65,Bengaluru,Student,2022-02-25,UPI,Active
+CUST0483,Sanjay Thomas,Salary,Male,18-25,Kozhikode,Salaried Professional,2019-05-03,ATM,Active
+CUST0484,Diya Das,Retail,Other,36-50,Kochi,Government Employee,2018-08-02,Branch,Active
+CUST0485,Maya Thomas,Small Business,Male,26-35,Thiruvananthapuram,Retired,2018-09-20,Branch,Active
+CUST0486,Neha Fernandes,Small Business,Female,36-50,Kozhikode,Homemaker,2023-11-05,UPI,Active
+CUST0487,Neha Kumar,Self-Employed,Female,51-65,Mumbai,Retired,2023-10-24,UPI,Active
+CUST0488,Zoya Menon,Retail,Female,18-25,Thiruvananthapuram,Student,2020-09-06,Mobile Banking,Active
+CUST0489,Aarav Iyer,Salary,Female,36-50,Hyderabad,Student,2023-10-22,UPI,Active
+CUST0490,Vikram Kumar,Senior Citizen,Male,66+,Coimbatore,Retired,2020-07-15,Branch,Active
+CUST0491,Neha Verma,Salary,Female,36-50,Hyderabad,Student,2023-08-23,Mobile Banking,Active
+CUST0492,Sana Thomas,Senior Citizen,Male,66+,Mangaluru,Homemaker,2024-04-25,UPI,Active
+CUST0493,Rahul Thomas,Retail,Other,18-25,Thrissur,Government Employee,2018-10-04,ATM,Inactive
+CUST0494,Kavya Pillai,Salary,Female,18-25,Coimbatore,Homemaker,2020-12-14,UPI,Active
+CUST0495,Ishaan Shetty,Senior Citizen,Male,66+,Kozhikode,Homemaker,2021-12-19,UPI,Active
+CUST0496,Maya Kumar,Salary,Female,26-35,Thrissur,Government Employee,2020-09-18,ATM,Active
+CUST0497,Meera Naidu,Retail,Other,18-25,Kochi,Government Employee,2018-11-18,Mobile Banking,Inactive
+CUST0498,Sana Shetty,Self-Employed,Male,26-35,Mangaluru,Small Business Owner,2021-07-15,Internet Banking,Active
+CUST0499,Arjun Nair,Retail,Other,26-35,Coimbatore,Self-Employed,2024-06-20,Internet Banking,Active
+CUST0500,Rohan Reddy,Salary,Other,51-65,Hyderabad,Self-Employed,2019-12-17,ATM,Active

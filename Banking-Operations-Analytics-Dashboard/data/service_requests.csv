@@ -1,0 +1,251 @@
+Request_ID,Customer_ID,Account_ID,Request_Date,Request_Category,Priority,Request_Status,Resolution_Date,Resolution_Days,Within_Target,Remarks
+REQ0001,CUST0218,ACC0262,2025-09-15,Mobile Banking Issue,Medium,Resolved,2025-09-19,4.0,Yes,Illustrative service record
+REQ0002,CUST0145,ACC0390,2025-01-07,KYC Update,Low,Resolved,2025-01-08,1.0,Yes,Illustrative service record
+REQ0003,CUST0160,ACC0508,2025-05-07,KYC Update,Low,Resolved,2025-05-12,5.0,Yes,Illustrative service record
+REQ0004,CUST0023,ACC0418,2025-06-03,KYC Update,Medium,Resolved,2025-06-04,1.0,Yes,Illustrative service record
+REQ0005,CUST0001,ACC0139,2025-01-21,UPI Issue,Low,Resolved,2025-01-25,4.0,Yes,Illustrative service record
+REQ0006,CUST0188,ACC0349,2025-12-15,Debit Card Issue,Medium,Resolved,2025-12-18,3.0,Yes,Illustrative service record
+REQ0007,CUST0390,ACC0151,2025-11-22,Account Statement,Medium,In Progress,,,Pending,Illustrative service record
+REQ0008,CUST0183,ACC0434,2025-12-15,UPI Issue,Medium,In Progress,,,Pending,Illustrative service record
+REQ0009,CUST0407,ACC0452,2025-12-17,General Enquiry,Medium,Resolved,2025-12-26,9.0,No,Illustrative service record
+REQ0010,CUST0367,ACC0568,2025-08-16,Address Change,High,Resolved,2025-08-24,8.0,No,Illustrative service record
+REQ0011,CUST0112,ACC0568,2025-08-22,Account Statement,Medium,Open,,,Pending,Illustrative service record
+REQ0012,CUST0044,ACC0499,2025-10-08,Debit Card Issue,Low,Resolved,2025-10-11,3.0,Yes,Illustrative service record
+REQ0013,CUST0244,ACC0127,2025-01-09,Address Change,Medium,Resolved,2025-01-14,5.0,Yes,Illustrative service record
+REQ0014,CUST0257,ACC0572,2025-09-26,Account Statement,Low,Resolved,2025-10-04,8.0,No,Illustrative service record
+REQ0015,CUST0276,ACC0352,2025-08-19,Debit Card Issue,Low,Resolved,2025-08-24,5.0,Yes,Illustrative service record
+REQ0016,CUST0325,ACC0110,2025-06-16,Address Change,Medium,Resolved,2025-06-25,9.0,No,Illustrative service record
+REQ0017,CUST0465,ACC0583,2025-02-25,Account Statement,Medium,Escalated,,,Pending,Illustrative service record
+REQ0018,CUST0369,ACC0144,2025-01-12,General Enquiry,Low,Resolved,2025-01-17,5.0,Yes,Illustrative service record
+REQ0019,CUST0121,ACC0351,2025-08-03,KYC Update,Low,Resolved,2025-08-09,6.0,No,Illustrative service record
+REQ0020,CUST0211,ACC0365,2025-09-11,Debit Card Issue,Low,Resolved,2025-09-19,8.0,No,Illustrative service record
+REQ0021,CUST0028,ACC0249,2025-11-03,Cheque Book Request,Medium,Resolved,2025-11-07,4.0,Yes,Illustrative service record
+REQ0022,CUST0143,ACC0128,2025-01-22,Address Change,Medium,Resolved,2025-01-28,6.0,No,Illustrative service record
+REQ0023,CUST0387,ACC0326,2025-11-11,Cheque Book Request,Medium,Resolved,2025-11-12,1.0,Yes,Illustrative service record
+REQ0024,CUST0471,ACC0529,2025-12-19,Cheque Book Request,Medium,Resolved,2025-12-27,8.0,No,Illustrative service record
+REQ0025,CUST0258,ACC0077,2025-11-23,UPI Issue,Medium,Resolved,2025-11-26,3.0,Yes,Illustrative service record
+REQ0026,CUST0017,ACC0040,2025-08-25,Debit Card Issue,High,In Progress,,,Pending,Illustrative service record
+REQ0027,CUST0012,ACC0500,2025-08-25,Mobile Banking Issue,Low,Escalated,,,Pending,Illustrative service record
+REQ0028,CUST0055,ACC0416,2025-06-22,KYC Update,Low,Resolved,2025-06-23,1.0,Yes,Illustrative service record
+REQ0029,CUST0455,ACC0112,2025-12-10,Cheque Book Request,Low,Resolved,2025-12-17,7.0,No,Illustrative service record
+REQ0030,CUST0215,ACC0252,2025-05-05,KYC Update,Medium,Escalated,2025-05-14,9.0,No,Illustrative service record
+REQ0031,CUST0493,ACC0498,2025-01-23,Cash Withdrawal Issue,Medium,Resolved,2025-02-01,9.0,No,Illustrative service record
+REQ0032,CUST0059,ACC0501,2025-02-17,Account Statement,Low,Resolved,2025-02-18,1.0,Yes,Illustrative service record
+REQ0033,CUST0168,ACC0260,2025-01-23,Account Statement,Medium,Resolved,2025-01-28,5.0,Yes,Illustrative service record
+REQ0034,CUST0015,ACC0386,2025-04-05,Cash Withdrawal Issue,Medium,Resolved,2025-04-12,7.0,No,Illustrative service record
+REQ0035,CUST0290,ACC0495,2025-11-09,Account Statement,Medium,Resolved,2025-11-10,1.0,Yes,Illustrative service record
+REQ0036,CUST0030,ACC0268,2025-04-17,Cheque Book Request,Medium,Escalated,,,Pending,Illustrative service record
+REQ0037,CUST0450,ACC0018,2025-05-13,KYC Update,Medium,Resolved,2025-05-16,3.0,Yes,Illustrative service record
+REQ0038,CUST0145,ACC0390,2025-02-22,UPI Issue,Medium,In Progress,,,Pending,Illustrative service record
+REQ0039,CUST0394,ACC0431,2025-04-05,Address Change,Medium,Resolved,2025-04-10,5.0,Yes,Illustrative service record
+REQ0040,CUST0418,ACC0479,2025-02-17,Cheque Book Request,Medium,Resolved,2025-02-20,3.0,Yes,Illustrative service record
+REQ0041,CUST0042,ACC0487,2025-01-01,Cheque Book Request,Low,Resolved,2025-01-05,4.0,Yes,Illustrative service record
+REQ0042,CUST0374,ACC0291,2025-06-13,KYC Update,Low,Resolved,2025-06-21,8.0,No,Illustrative service record
+REQ0043,CUST0417,ACC0219,2025-04-13,UPI Issue,High,In Progress,,,Pending,Illustrative service record
+REQ0044,CUST0344,ACC0494,2025-04-04,Address Change,Low,Open,,,Pending,Illustrative service record
+REQ0045,CUST0327,ACC0141,2025-02-19,Mobile Banking Issue,Low,Resolved,2025-02-20,1.0,Yes,Illustrative service record
+REQ0046,CUST0006,ACC0322,2025-02-08,Debit Card Issue,Medium,Resolved,2025-02-12,4.0,Yes,Illustrative service record
+REQ0047,CUST0185,ACC0132,2025-03-03,Cash Withdrawal Issue,Medium,Escalated,2025-03-10,7.0,No,Illustrative service record
+REQ0048,CUST0225,ACC0229,2025-12-25,Loan Enquiry,Low,Resolved,2025-12-29,4.0,Yes,Illustrative service record
+REQ0049,CUST0070,ACC0309,2025-07-04,Cash Withdrawal Issue,Low,In Progress,,,Pending,Illustrative service record
+REQ0050,CUST0351,ACC0194,2025-11-25,KYC Update,Medium,Resolved,2025-11-30,5.0,Yes,Illustrative service record
+REQ0051,CUST0212,ACC0518,2025-02-18,Address Change,Low,Resolved,2025-02-24,6.0,No,Illustrative service record
+REQ0052,CUST0391,ACC0582,2025-09-05,General Enquiry,Medium,Resolved,2025-09-08,3.0,Yes,Illustrative service record
+REQ0053,CUST0274,ACC0110,2025-05-28,Debit Card Issue,Low,Resolved,2025-06-02,5.0,Yes,Illustrative service record
+REQ0054,CUST0099,ACC0037,2025-04-12,Address Change,Medium,Resolved,2025-04-16,4.0,Yes,Illustrative service record
+REQ0055,CUST0356,ACC0334,2025-11-24,Mobile Banking Issue,Medium,Escalated,2025-12-09,15.0,No,Illustrative service record
+REQ0056,CUST0016,ACC0345,2025-01-26,Cheque Book Request,Medium,Resolved,2025-01-27,1.0,Yes,Illustrative service record
+REQ0057,CUST0261,ACC0565,2025-10-22,Account Statement,Medium,Resolved,2025-10-30,8.0,No,Illustrative service record
+REQ0058,CUST0404,ACC0047,2025-03-12,Cheque Book Request,Medium,In Progress,,,Pending,Illustrative service record
+REQ0059,CUST0248,ACC0566,2025-05-25,KYC Update,Medium,Resolved,2025-06-01,7.0,No,Illustrative service record
+REQ0060,CUST0126,ACC0035,2025-05-14,Debit Card Issue,Medium,Resolved,2025-05-15,1.0,Yes,Illustrative service record
+REQ0061,CUST0198,ACC0585,2025-09-28,Cash Withdrawal Issue,Low,Resolved,2025-10-01,3.0,Yes,Illustrative service record
+REQ0062,CUST0223,ACC0129,2025-12-22,Account Statement,Medium,Resolved,2025-12-28,6.0,No,Illustrative service record
+REQ0063,CUST0304,ACC0163,2025-09-12,Cash Withdrawal Issue,Low,Resolved,2025-09-17,5.0,Yes,Illustrative service record
+REQ0064,CUST0052,ACC0144,2025-02-01,Debit Card Issue,Medium,Resolved,2025-02-06,5.0,Yes,Illustrative service record
+REQ0065,CUST0441,ACC0182,2025-05-26,General Enquiry,Medium,Escalated,,,Pending,Illustrative service record
+REQ0066,CUST0048,ACC0481,2025-01-19,Mobile Banking Issue,Medium,Resolved,2025-01-23,4.0,Yes,Illustrative service record
+REQ0067,CUST0381,ACC0420,2025-08-01,Cash Withdrawal Issue,High,Resolved,2025-08-04,3.0,Yes,Illustrative service record
+REQ0068,CUST0185,ACC0107,2025-12-16,Cash Withdrawal Issue,Medium,Resolved,2025-12-18,2.0,Yes,Illustrative service record
+REQ0069,CUST0112,ACC0375,2025-06-02,General Enquiry,Low,Resolved,2025-06-06,4.0,Yes,Illustrative service record
+REQ0070,CUST0346,ACC0001,2025-05-05,Mobile Banking Issue,Medium,Resolved,2025-05-11,6.0,No,Illustrative service record
+REQ0071,CUST0125,ACC0438,2025-02-26,General Enquiry,Medium,Resolved,2025-03-03,5.0,Yes,Illustrative service record
+REQ0072,CUST0135,ACC0345,2025-05-20,General Enquiry,Medium,Resolved,2025-05-26,6.0,No,Illustrative service record
+REQ0073,CUST0234,ACC0132,2025-03-15,Cheque Book Request,Medium,Resolved,2025-03-17,2.0,Yes,Illustrative service record
+REQ0074,CUST0148,ACC0148,2025-08-24,Account Statement,Low,In Progress,,,Pending,Illustrative service record
+REQ0075,CUST0075,ACC0206,2025-01-06,Account Statement,Medium,In Progress,,,Pending,Illustrative service record
+REQ0076,CUST0341,ACC0493,2025-08-13,Cash Withdrawal Issue,High,In Progress,,,Pending,Illustrative service record
+REQ0077,CUST0139,ACC0032,2025-11-09,Address Change,Medium,Escalated,2025-11-20,11.0,No,Illustrative service record
+REQ0078,CUST0051,ACC0056,2025-03-18,UPI Issue,High,Resolved,2025-03-27,9.0,No,Illustrative service record
+REQ0079,CUST0494,ACC0010,2025-06-01,Mobile Banking Issue,Medium,Escalated,,,Pending,Illustrative service record
+REQ0080,CUST0309,ACC0436,2025-01-16,Address Change,Medium,Resolved,2025-01-21,5.0,Yes,Illustrative service record
+REQ0081,CUST0087,ACC0404,2025-08-25,Cheque Book Request,Medium,Escalated,,,Pending,Illustrative service record
+REQ0082,CUST0094,ACC0311,2025-10-07,Account Statement,High,Resolved,2025-10-12,5.0,Yes,Illustrative service record
+REQ0083,CUST0118,ACC0468,2025-04-24,Loan Enquiry,High,Resolved,2025-05-02,8.0,No,Illustrative service record
+REQ0084,CUST0312,ACC0429,2025-12-19,Address Change,Low,In Progress,,,Pending,Illustrative service record
+REQ0085,CUST0007,ACC0435,2025-07-01,UPI Issue,Low,Resolved,2025-07-04,3.0,Yes,Illustrative service record
+REQ0086,CUST0458,ACC0454,2025-11-09,Cash Withdrawal Issue,High,Escalated,,,Pending,Illustrative service record
+REQ0087,CUST0292,ACC0527,2025-07-26,UPI Issue,Medium,Escalated,2025-08-07,12.0,No,Illustrative service record
+REQ0088,CUST0183,ACC0488,2025-04-04,Debit Card Issue,Medium,Escalated,,,Pending,Illustrative service record
+REQ0089,CUST0287,ACC0200,2025-02-18,General Enquiry,High,Resolved,2025-02-19,1.0,Yes,Illustrative service record
+REQ0090,CUST0027,ACC0442,2025-10-07,Cheque Book Request,Medium,Resolved,2025-10-15,8.0,No,Illustrative service record
+REQ0091,CUST0464,ACC0235,2025-02-05,KYC Update,High,Resolved,2025-02-09,4.0,Yes,Illustrative service record
+REQ0092,CUST0380,ACC0319,2025-09-11,Mobile Banking Issue,Medium,Open,,,Pending,Illustrative service record
+REQ0093,CUST0233,ACC0477,2025-10-21,Loan Enquiry,Low,Resolved,2025-10-22,1.0,Yes,Illustrative service record
+REQ0094,CUST0279,ACC0019,2025-01-20,Mobile Banking Issue,Low,Open,,,Pending,Illustrative service record
+REQ0095,CUST0288,ACC0028,2025-02-28,UPI Issue,Medium,In Progress,,,Pending,Illustrative service record
+REQ0096,CUST0433,ACC0284,2025-06-06,General Enquiry,Medium,Resolved,2025-06-12,6.0,No,Illustrative service record
+REQ0097,CUST0020,ACC0135,2025-04-07,Address Change,Medium,Open,,,Pending,Illustrative service record
+REQ0098,CUST0465,ACC0529,2025-12-15,Cheque Book Request,Medium,Escalated,2025-12-25,10.0,No,Illustrative service record
+REQ0099,CUST0016,ACC0203,2025-03-07,Loan Enquiry,Medium,Open,,,Pending,Illustrative service record
+REQ0100,CUST0030,ACC0445,2025-01-20,Cheque Book Request,Medium,Resolved,2025-01-22,2.0,Yes,Illustrative service record
+REQ0101,CUST0087,ACC0404,2025-02-08,Loan Enquiry,Medium,Escalated,2025-02-21,13.0,No,Illustrative service record
+REQ0102,CUST0333,ACC0519,2025-09-23,Address Change,Medium,Resolved,2025-09-29,6.0,No,Illustrative service record
+REQ0103,CUST0174,ACC0335,2025-10-11,KYC Update,Medium,Resolved,2025-10-13,2.0,Yes,Illustrative service record
+REQ0104,CUST0152,ACC0429,2025-03-08,Cash Withdrawal Issue,Low,Resolved,2025-03-13,5.0,Yes,Illustrative service record
+REQ0105,CUST0092,ACC0571,2025-06-04,KYC Update,Medium,Resolved,2025-06-06,2.0,Yes,Illustrative service record
+REQ0106,CUST0069,ACC0041,2025-05-26,KYC Update,Medium,Escalated,2025-06-08,13.0,No,Illustrative service record
+REQ0107,CUST0166,ACC0082,2025-11-23,Mobile Banking Issue,Low,Resolved,2025-11-30,7.0,No,Illustrative service record
+REQ0108,CUST0449,ACC0396,2025-05-22,KYC Update,Medium,In Progress,,,Pending,Illustrative service record
+REQ0109,CUST0104,ACC0342,2025-02-14,Cheque Book Request,Low,Resolved,2025-02-21,7.0,No,Illustrative service record
+REQ0110,CUST0018,ACC0383,2025-09-22,General Enquiry,Medium,Resolved,2025-09-29,7.0,No,Illustrative service record
+REQ0111,CUST0427,ACC0058,2025-09-11,UPI Issue,Low,Resolved,2025-09-13,2.0,Yes,Illustrative service record
+REQ0112,CUST0331,ACC0517,2025-08-21,Cash Withdrawal Issue,Low,In Progress,,,Pending,Illustrative service record
+REQ0113,CUST0047,ACC0425,2025-10-08,Loan Enquiry,Medium,Resolved,2025-10-16,8.0,No,Illustrative service record
+REQ0114,CUST0163,ACC0103,2025-08-16,Mobile Banking Issue,Low,Open,,,Pending,Illustrative service record
+REQ0115,CUST0109,ACC0113,2025-07-24,Mobile Banking Issue,High,Resolved,2025-08-02,9.0,No,Illustrative service record
+REQ0116,CUST0133,ACC0167,2025-08-18,Cheque Book Request,Low,Open,,,Pending,Illustrative service record
+REQ0117,CUST0021,ACC0426,2025-11-19,Address Change,Low,In Progress,,,Pending,Illustrative service record
+REQ0118,CUST0261,ACC0565,2025-06-13,Cash Withdrawal Issue,High,Resolved,2025-06-16,3.0,Yes,Illustrative service record
+REQ0119,CUST0463,ACC0467,2025-01-27,Account Statement,Medium,Escalated,,,Pending,Illustrative service record
+REQ0120,CUST0486,ACC0086,2025-08-07,UPI Issue,Low,Escalated,,,Pending,Illustrative service record
+REQ0121,CUST0200,ACC0496,2025-03-03,Account Statement,Low,In Progress,,,Pending,Illustrative service record
+REQ0122,CUST0283,ACC0350,2025-08-22,General Enquiry,Low,Resolved,2025-08-28,6.0,No,Illustrative service record
+REQ0123,CUST0120,ACC0146,2025-12-10,Cash Withdrawal Issue,Medium,In Progress,,,Pending,Illustrative service record
+REQ0124,CUST0004,ACC0068,2025-06-16,Cash Withdrawal Issue,Medium,Resolved,2025-06-20,4.0,Yes,Illustrative service record
+REQ0125,CUST0024,ACC0211,2025-01-07,UPI Issue,Medium,Resolved,2025-01-12,5.0,Yes,Illustrative service record
+REQ0126,CUST0500,ACC0238,2025-11-13,Mobile Banking Issue,Medium,Resolved,2025-11-17,4.0,Yes,Illustrative service record
+REQ0127,CUST0166,ACC0142,2025-12-18,Cheque Book Request,Medium,Resolved,2025-12-26,8.0,No,Illustrative service record
+REQ0128,CUST0015,ACC0474,2025-08-26,Debit Card Issue,Low,Open,,,Pending,Illustrative service record
+REQ0129,CUST0140,ACC0150,2025-02-27,Account Statement,High,Resolved,2025-03-03,4.0,Yes,Illustrative service record
+REQ0130,CUST0017,ACC0053,2025-05-24,KYC Update,High,Resolved,2025-06-01,8.0,No,Illustrative service record
+REQ0131,CUST0146,ACC0020,2025-07-18,Account Statement,Medium,Resolved,2025-07-25,7.0,No,Illustrative service record
+REQ0132,CUST0360,ACC0063,2025-07-06,Cheque Book Request,Medium,Resolved,2025-07-12,6.0,No,Illustrative service record
+REQ0133,CUST0410,ACC0379,2025-01-24,Loan Enquiry,Medium,Resolved,2025-01-30,6.0,No,Illustrative service record
+REQ0134,CUST0063,ACC0134,2025-05-25,KYC Update,Low,Resolved,2025-06-02,8.0,No,Illustrative service record
+REQ0135,CUST0088,ACC0586,2025-09-12,KYC Update,Low,Resolved,2025-09-14,2.0,Yes,Illustrative service record
+REQ0136,CUST0376,ACC0308,2025-03-14,KYC Update,Medium,In Progress,,,Pending,Illustrative service record
+REQ0137,CUST0089,ACC0085,2025-11-06,Account Statement,Medium,In Progress,,,Pending,Illustrative service record
+REQ0138,CUST0300,ACC0537,2025-03-04,Debit Card Issue,Medium,Resolved,2025-03-05,1.0,Yes,Illustrative service record
+REQ0139,CUST0421,ACC0084,2025-04-28,Debit Card Issue,Low,Escalated,,,Pending,Illustrative service record
+REQ0140,CUST0140,ACC0150,2025-06-14,UPI Issue,Medium,Resolved,2025-06-22,8.0,No,Illustrative service record
+REQ0141,CUST0424,ACC0245,2025-02-24,Cash Withdrawal Issue,Medium,Escalated,,,Pending,Illustrative service record
+REQ0142,CUST0152,ACC0429,2025-07-18,General Enquiry,Low,Resolved,2025-07-22,4.0,Yes,Illustrative service record
+REQ0143,CUST0051,ACC0093,2025-11-27,Cheque Book Request,Medium,Resolved,2025-12-03,6.0,No,Illustrative service record
+REQ0144,CUST0252,ACC0333,2025-07-12,Cash Withdrawal Issue,Medium,Resolved,2025-07-19,7.0,No,Illustrative service record
+REQ0145,CUST0129,ACC0048,2025-07-02,Debit Card Issue,Medium,Resolved,2025-07-05,3.0,Yes,Illustrative service record
+REQ0146,CUST0378,ACC0280,2025-11-05,Address Change,High,Resolved,2025-11-10,5.0,Yes,Illustrative service record
+REQ0147,CUST0475,ACC0410,2025-02-16,General Enquiry,Medium,Resolved,2025-02-21,5.0,Yes,Illustrative service record
+REQ0148,CUST0266,ACC0507,2025-09-05,Cheque Book Request,High,Resolved,2025-09-14,9.0,No,Illustrative service record
+REQ0149,CUST0240,ACC0370,2025-05-24,Debit Card Issue,Medium,Resolved,2025-05-27,3.0,Yes,Illustrative service record
+REQ0150,CUST0352,ACC0156,2025-12-02,General Enquiry,Medium,Resolved,2025-12-05,3.0,Yes,Illustrative service record
+REQ0151,CUST0240,ACC0238,2025-11-17,Debit Card Issue,Low,Resolved,2025-11-22,5.0,Yes,Illustrative service record
+REQ0152,CUST0410,ACC0379,2025-03-10,Account Statement,Medium,Resolved,2025-03-17,7.0,No,Illustrative service record
+REQ0153,CUST0126,ACC0167,2025-02-09,UPI Issue,Medium,Resolved,2025-02-13,4.0,Yes,Illustrative service record
+REQ0154,CUST0098,ACC0083,2025-04-27,UPI Issue,Low,Open,,,Pending,Illustrative service record
+REQ0155,CUST0058,ACC0411,2025-11-01,Loan Enquiry,Medium,Resolved,2025-11-06,5.0,Yes,Illustrative service record
+REQ0156,CUST0176,ACC0257,2025-06-12,KYC Update,Medium,In Progress,,,Pending,Illustrative service record
+REQ0157,CUST0292,ACC0525,2025-02-11,Account Statement,Medium,Open,,,Pending,Illustrative service record
+REQ0158,CUST0235,ACC0260,2025-06-15,Account Statement,Medium,Resolved,2025-06-24,9.0,No,Illustrative service record
+REQ0159,CUST0480,ACC0041,2025-10-18,Loan Enquiry,Medium,In Progress,,,Pending,Illustrative service record
+REQ0160,CUST0474,ACC0092,2025-11-08,Cash Withdrawal Issue,High,Resolved,2025-11-15,7.0,No,Illustrative service record
+REQ0161,CUST0222,ACC0208,2025-11-07,General Enquiry,Medium,Resolved,2025-11-16,9.0,No,Illustrative service record
+REQ0162,CUST0454,ACC0556,2025-11-09,Loan Enquiry,High,Open,,,Pending,Illustrative service record
+REQ0163,CUST0168,ACC0260,2025-01-23,General Enquiry,Medium,In Progress,,,Pending,Illustrative service record
+REQ0164,CUST0057,ACC0346,2025-03-09,Cheque Book Request,Medium,Resolved,2025-03-14,5.0,Yes,Illustrative service record
+REQ0165,CUST0486,ACC0086,2025-10-07,KYC Update,Low,Resolved,2025-10-16,9.0,No,Illustrative service record
+REQ0166,CUST0269,ACC0588,2025-02-16,Cash Withdrawal Issue,Medium,Escalated,,,Pending,Illustrative service record
+REQ0167,CUST0373,ACC0034,2025-02-27,Cheque Book Request,Medium,Resolved,2025-03-02,3.0,Yes,Illustrative service record
+REQ0168,CUST0311,ACC0060,2025-11-26,Mobile Banking Issue,Medium,Escalated,2025-12-12,16.0,No,Illustrative service record
+REQ0169,CUST0097,ACC0397,2025-11-15,Mobile Banking Issue,Low,In Progress,,,Pending,Illustrative service record
+REQ0170,CUST0441,ACC0182,2025-11-03,Address Change,Medium,Resolved,2025-11-08,5.0,Yes,Illustrative service record
+REQ0171,CUST0196,ACC0176,2025-05-27,Mobile Banking Issue,Low,Escalated,2025-06-12,16.0,No,Illustrative service record
+REQ0172,CUST0049,ACC0537,2025-06-14,General Enquiry,Low,Resolved,2025-06-18,4.0,Yes,Illustrative service record
+REQ0173,CUST0348,ACC0340,2025-01-17,Account Statement,Medium,In Progress,,,Pending,Illustrative service record
+REQ0174,CUST0197,ACC0184,2025-06-08,KYC Update,Low,Resolved,2025-06-10,2.0,Yes,Illustrative service record
+REQ0175,CUST0028,ACC0249,2025-06-11,Loan Enquiry,Medium,Escalated,,,Pending,Illustrative service record
+REQ0176,CUST0034,ACC0560,2025-03-02,KYC Update,Medium,In Progress,,,Pending,Illustrative service record
+REQ0177,CUST0098,ACC0083,2025-01-16,General Enquiry,Low,Resolved,2025-01-17,1.0,Yes,Illustrative service record
+REQ0178,CUST0444,ACC0253,2025-03-17,General Enquiry,Medium,Open,,,Pending,Illustrative service record
+REQ0179,CUST0452,ACC0579,2025-10-26,KYC Update,Low,Resolved,2025-10-29,3.0,Yes,Illustrative service record
+REQ0180,CUST0155,ACC0312,2025-02-01,Cheque Book Request,Medium,Resolved,2025-02-02,1.0,Yes,Illustrative service record
+REQ0181,CUST0343,ACC0571,2025-03-08,Mobile Banking Issue,Medium,Resolved,2025-03-12,4.0,Yes,Illustrative service record
+REQ0182,CUST0251,ACC0230,2025-11-21,Address Change,Medium,Resolved,2025-11-28,7.0,No,Illustrative service record
+REQ0183,CUST0226,ACC0483,2025-02-15,Address Change,Medium,In Progress,,,Pending,Illustrative service record
+REQ0184,CUST0116,ACC0098,2025-06-10,KYC Update,Medium,Resolved,2025-06-12,2.0,Yes,Illustrative service record
+REQ0185,CUST0050,ACC0534,2025-07-14,Account Statement,Medium,Resolved,2025-07-20,6.0,No,Illustrative service record
+REQ0186,CUST0409,ACC0419,2025-12-28,KYC Update,Low,In Progress,,,Pending,Illustrative service record
+REQ0187,CUST0363,ACC0400,2025-03-03,Account Statement,High,Resolved,2025-03-05,2.0,Yes,Illustrative service record
+REQ0188,CUST0426,ACC0228,2025-11-08,Mobile Banking Issue,Medium,Resolved,2025-11-15,7.0,No,Illustrative service record
+REQ0189,CUST0438,ACC0562,2025-09-06,Cheque Book Request,Low,Resolved,2025-09-14,8.0,No,Illustrative service record
+REQ0190,CUST0361,ACC0267,2025-03-20,Account Statement,Medium,Resolved,2025-03-21,1.0,Yes,Illustrative service record
+REQ0191,CUST0058,ACC0320,2025-03-15,General Enquiry,Medium,Resolved,2025-03-19,4.0,Yes,Illustrative service record
+REQ0192,CUST0186,ACC0554,2025-08-22,Mobile Banking Issue,Low,Escalated,,,Pending,Illustrative service record
+REQ0193,CUST0379,ACC0092,2025-07-22,Mobile Banking Issue,Low,In Progress,,,Pending,Illustrative service record
+REQ0194,CUST0475,ACC0410,2025-11-24,Debit Card Issue,Low,Resolved,2025-11-26,2.0,Yes,Illustrative service record
+REQ0195,CUST0142,ACC0278,2025-04-13,Cash Withdrawal Issue,Low,Resolved,2025-04-17,4.0,Yes,Illustrative service record
+REQ0196,CUST0129,ACC0048,2025-03-24,General Enquiry,Low,Resolved,2025-03-31,7.0,No,Illustrative service record
+REQ0197,CUST0076,ACC0161,2025-12-25,Debit Card Issue,Medium,Escalated,,,Pending,Illustrative service record
+REQ0198,CUST0077,ACC0367,2025-08-13,Address Change,Low,Resolved,2025-08-17,4.0,Yes,Illustrative service record
+REQ0199,CUST0261,ACC0565,2025-11-17,Loan Enquiry,Medium,Resolved,2025-11-25,8.0,No,Illustrative service record
+REQ0200,CUST0247,ACC0191,2025-01-20,Loan Enquiry,Medium,Resolved,2025-01-24,4.0,Yes,Illustrative service record
+REQ0201,CUST0112,ACC0375,2025-01-02,Cash Withdrawal Issue,Low,Resolved,2025-01-03,1.0,Yes,Illustrative service record
+REQ0202,CUST0500,ACC0238,2025-06-17,Cheque Book Request,High,Resolved,2025-06-24,7.0,No,Illustrative service record
+REQ0203,CUST0453,ACC0345,2025-05-13,UPI Issue,Medium,Resolved,2025-05-20,7.0,No,Illustrative service record
+REQ0204,CUST0284,ACC0317,2025-08-21,KYC Update,Low,Open,,,Pending,Illustrative service record
+REQ0205,CUST0216,ACC0013,2025-04-06,Address Change,Medium,Resolved,2025-04-13,7.0,No,Illustrative service record
+REQ0206,CUST0498,ACC0520,2025-09-10,Address Change,Low,Escalated,,,Pending,Illustrative service record
+REQ0207,CUST0211,ACC0599,2025-04-11,Address Change,Medium,In Progress,,,Pending,Illustrative service record
+REQ0208,CUST0161,ACC0014,2025-09-12,Cheque Book Request,Medium,In Progress,,,Pending,Illustrative service record
+REQ0209,CUST0346,ACC0001,2025-06-23,General Enquiry,Medium,Resolved,2025-06-29,6.0,No,Illustrative service record
+REQ0210,CUST0405,ACC0564,2025-01-02,Account Statement,Medium,Resolved,2025-01-06,4.0,Yes,Illustrative service record
+REQ0211,CUST0162,ACC0158,2025-03-19,Loan Enquiry,Low,Resolved,2025-03-24,5.0,Yes,Illustrative service record
+REQ0212,CUST0072,ACC0177,2025-01-19,Mobile Banking Issue,Medium,In Progress,,,Pending,Illustrative service record
+REQ0213,CUST0375,ACC0272,2025-06-12,Account Statement,Medium,Resolved,2025-06-18,6.0,No,Illustrative service record
+REQ0214,CUST0067,ACC0236,2025-08-13,UPI Issue,Low,Resolved,2025-08-18,5.0,Yes,Illustrative service record
+REQ0215,CUST0480,ACC0041,2025-05-07,General Enquiry,Medium,Open,,,Pending,Illustrative service record
+REQ0216,CUST0024,ACC0559,2025-02-08,Mobile Banking Issue,Medium,Resolved,2025-02-11,3.0,Yes,Illustrative service record
+REQ0217,CUST0074,ACC0125,2025-01-20,Mobile Banking Issue,Medium,Resolved,2025-01-26,6.0,No,Illustrative service record
+REQ0218,CUST0344,ACC0494,2025-10-05,Address Change,Low,In Progress,,,Pending,Illustrative service record
+REQ0219,CUST0367,ACC0313,2025-10-13,KYC Update,Low,Resolved,2025-10-22,9.0,No,Illustrative service record
+REQ0220,CUST0413,ACC0299,2025-11-21,Account Statement,Medium,Resolved,2025-11-27,6.0,No,Illustrative service record
+REQ0221,CUST0472,ACC0423,2025-08-18,KYC Update,Medium,Escalated,,,Pending,Illustrative service record
+REQ0222,CUST0207,ACC0482,2025-11-20,Cheque Book Request,Medium,Open,,,Pending,Illustrative service record
+REQ0223,CUST0160,ACC0311,2025-07-14,KYC Update,Medium,Escalated,,,Pending,Illustrative service record
+REQ0224,CUST0114,ACC0294,2025-11-27,General Enquiry,Medium,Open,,,Pending,Illustrative service record
+REQ0225,CUST0108,ACC0359,2025-09-06,Debit Card Issue,Medium,Resolved,2025-09-12,6.0,No,Illustrative service record
+REQ0226,CUST0172,ACC0551,2025-03-11,Mobile Banking Issue,Medium,Resolved,2025-03-18,7.0,No,Illustrative service record
+REQ0227,CUST0406,ACC0171,2025-07-13,Account Statement,Medium,Resolved,2025-07-16,3.0,Yes,Illustrative service record
+REQ0228,CUST0399,ACC0147,2025-06-15,Cheque Book Request,Low,Resolved,2025-06-18,3.0,Yes,Illustrative service record
+REQ0229,CUST0485,ACC0515,2025-12-27,General Enquiry,Medium,Resolved,2026-01-05,9.0,No,Illustrative service record
+REQ0230,CUST0243,ACC0144,2025-12-22,Account Statement,Medium,Resolved,2025-12-25,3.0,Yes,Illustrative service record
+REQ0231,CUST0349,ACC0040,2025-05-21,Cash Withdrawal Issue,Medium,Resolved,2025-05-28,7.0,No,Illustrative service record
+REQ0232,CUST0024,ACC0362,2025-02-10,UPI Issue,Medium,Resolved,2025-02-17,7.0,No,Illustrative service record
+REQ0233,CUST0194,ACC0491,2025-03-17,Loan Enquiry,Medium,Resolved,2025-03-24,7.0,No,Illustrative service record
+REQ0234,CUST0490,ACC0590,2025-10-06,General Enquiry,High,Resolved,2025-10-11,5.0,Yes,Illustrative service record
+REQ0235,CUST0131,ACC0209,2025-04-22,General Enquiry,Medium,Escalated,,,Pending,Illustrative service record
+REQ0236,CUST0267,ACC0536,2025-10-23,Account Statement,Medium,Resolved,2025-10-25,2.0,Yes,Illustrative service record
+REQ0237,CUST0140,ACC0150,2025-09-18,UPI Issue,Medium,Resolved,2025-09-22,4.0,Yes,Illustrative service record
+REQ0238,CUST0279,ACC0029,2025-02-13,KYC Update,Medium,Resolved,2025-02-17,4.0,Yes,Illustrative service record
+REQ0239,CUST0300,ACC0070,2025-03-21,Cheque Book Request,High,Resolved,2025-03-25,4.0,Yes,Illustrative service record
+REQ0240,CUST0309,ACC0436,2025-11-20,UPI Issue,Medium,Resolved,2025-11-21,1.0,Yes,Illustrative service record
+REQ0241,CUST0449,ACC0162,2025-03-26,Cash Withdrawal Issue,Low,Open,,,Pending,Illustrative service record
+REQ0242,CUST0257,ACC0572,2025-03-01,Mobile Banking Issue,Low,Open,,,Pending,Illustrative service record
+REQ0243,CUST0051,ACC0093,2025-03-07,Account Statement,Low,Open,,,Pending,Illustrative service record
+REQ0244,CUST0423,ACC0405,2025-11-25,KYC Update,Medium,Resolved,2025-11-27,2.0,Yes,Illustrative service record
+REQ0245,CUST0304,ACC0163,2025-02-06,Account Statement,Low,Resolved,2025-02-09,3.0,Yes,Illustrative service record
+REQ0246,CUST0305,ACC0213,2025-08-06,UPI Issue,Low,Open,,,Pending,Illustrative service record
+REQ0247,CUST0179,ACC0324,2025-04-04,Cheque Book Request,Medium,Resolved,2025-04-12,8.0,No,Illustrative service record
+REQ0248,CUST0205,ACC0080,2025-01-23,UPI Issue,Medium,Open,,,Pending,Illustrative service record
+REQ0249,CUST0328,ACC0082,2025-08-13,Mobile Banking Issue,High,Resolved,2025-08-17,4.0,Yes,Illustrative service record
+REQ0250,CUST0436,ACC0563,2025-09-08,Loan Enquiry,High,Resolved,2025-09-12,4.0,Yes,Illustrative service record

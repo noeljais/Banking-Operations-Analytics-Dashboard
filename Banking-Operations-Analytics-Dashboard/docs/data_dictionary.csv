@@ -1,0 +1,51 @@
+Table,Field,Type,Business definition,Data note
+Customers,Customer_ID,Date/Number,Synthetic customer key,Synthetic / no real PII
+Customers,Customer_Name,Date/Number,Customer Name,Synthetic / no real PII
+Customers,Customer_Category,Date/Number,Customer Category,Synthetic / no real PII
+Customers,Gender,Date/Number,Gender,Synthetic / no real PII
+Customers,Age_Group,Date/Number,Age Group,Synthetic / no real PII
+Customers,City,Date/Number,City,Synthetic / no real PII
+Customers,Occupation,Date/Number,Occupation,Synthetic / no real PII
+Customers,Customer_Since,Text,Customer Since,Synthetic / no real PII
+Customers,Preferred_Channel,Date/Number,Preferred Channel,Synthetic / no real PII
+Customers,Customer_Status,Date/Number,Customer Status,Synthetic / no real PII
+Accounts,Account_ID,Date/Number,Synthetic account key linked to Customer_ID,Synthetic / no real PII
+Accounts,Customer_ID,Date/Number,Synthetic customer key,Synthetic / no real PII
+Accounts,Account_Type,Date/Number,Account Type,Synthetic / no real PII
+Accounts,Account_Open_Date,Text,Account Open Date,Synthetic / no real PII
+Accounts,Account_Status,Date/Number,Account Status,Synthetic / no real PII
+Accounts,Branch_Code,Date/Number,Branch Code,Synthetic / no real PII
+Accounts,Current_Balance,Date/Number,Illustrative current balance in Indian rupees,Synthetic / no real PII
+Accounts,Interest_Rate,Date/Number,Interest Rate,Synthetic / no real PII
+Accounts,Debit_Card_Active,Date/Number,Debit Card Active,Synthetic / no real PII
+Accounts,Digital_Banking_Active,Date/Number,Digital Banking Active,Synthetic / no real PII
+Transactions,Transaction_ID,Date/Number,Synthetic transaction key,Synthetic / no real PII
+Transactions,Transaction_Date,Text,Transaction Date,Synthetic / no real PII
+Transactions,Account_ID,Date/Number,Synthetic account key linked to Customer_ID,Synthetic / no real PII
+Transactions,Customer_ID,Date/Number,Synthetic customer key,Synthetic / no real PII
+Transactions,Transaction_Type,Date/Number,Transaction Type,Synthetic / no real PII
+Transactions,Transaction_Category,Date/Number,Transaction Category,Synthetic / no real PII
+Transactions,Channel,Date/Number,Channel,Synthetic / no real PII
+Transactions,Amount_INR,Date/Number,Transaction amount in Indian rupees,Synthetic / no real PII
+Transactions,Transaction_Status,Date/Number,Transaction Status,Synthetic / no real PII
+Transactions,Is_Branch_Flow,Date/Number,Yes for new cash/cheque flow relevant to branch deposit analysis,Synthetic / no real PII
+Transactions,Remarks,Date/Number,Remarks,Synthetic / no real PII
+Service Requests,Request_ID,Date/Number,Synthetic service request key,Synthetic / no real PII
+Service Requests,Customer_ID,Date/Number,Synthetic customer key,Synthetic / no real PII
+Service Requests,Account_ID,Date/Number,Synthetic account key linked to Customer_ID,Synthetic / no real PII
+Service Requests,Request_Date,Text,Request Date,Synthetic / no real PII
+Service Requests,Request_Category,Date/Number,Request Category,Synthetic / no real PII
+Service Requests,Priority,Date/Number,Priority,Synthetic / no real PII
+Service Requests,Request_Status,Date/Number,Request Status,Synthetic / no real PII
+Service Requests,Resolution_Date,Text,Resolution Date,Synthetic / no real PII
+Service Requests,Resolution_Days,Date/Number,Calendar days between request and resolution,Synthetic / no real PII
+Service Requests,Within_Target,Date/Number,Illustrative target is five calendar days,Synthetic / no real PII
+Service Requests,Remarks,Date/Number,Remarks,Synthetic / no real PII
+Banking Products,Product_Record_ID,Date/Number,Synthetic product adoption key,Synthetic / no real PII
+Banking Products,Customer_ID,Date/Number,Synthetic customer key,Synthetic / no real PII
+Banking Products,Product_Type,Date/Number,Product Type,Synthetic / no real PII
+Banking Products,Adoption_Date,Text,Adoption Date,Synthetic / no real PII
+Banking Products,Product_Status,Date/Number,Product Status,Synthetic / no real PII
+Banking Products,Monthly_Value_INR,Date/Number,Monthly Value INR,Synthetic / no real PII
+Banking Products,Engagement_Level,Date/Number,Engagement Level,Synthetic / no real PII
+Banking Products,Opportunity_Flag,Date/Number,Opportunity Flag,Synthetic / no real PII

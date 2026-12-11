@@ -1,0 +1,10 @@
+{
+  "customers": 500,
+  "accounts": 600,
+  "transactions": 5000,
+  "service_requests": 250,
+  "products": 300,
+  "branch_deposits_inr": 6461250,
+  "branch_withdrawals_inr": 742250,
+  "resolution_rate": 0.664
+}
